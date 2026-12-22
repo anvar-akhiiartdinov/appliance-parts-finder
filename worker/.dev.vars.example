@@ -1,0 +1,7 @@
+# Copy to .dev.vars (gitignored) for `npx wrangler dev`.
+# docker compose's Postgres, reached through the Neon proxy (NEON_HTTP_ENDPOINT in wrangler.toml).
+DATABASE_URL=postgres://postgres:postgres@db.localtest.me:5432/main
+ACCESS_CODE=LOCAL-DEV01
+SESSION_SECRET=local-development-secret-change-me-0123456789
+# Optional: chat and rating-plate scanning need a Groq key.
+GROQ_API_KEY=

@@ -1,0 +1,1366 @@
+:root {
+  color-scheme: light;
+  --bg: #f7f8fa;
+  --panel-bg: #ffffff;
+  --border: #e2e5ea;
+  --text: #1a1d23;
+  --text-muted: #6b7280;
+  --accent: #2563eb;
+  --accent-unmatched: #dc2626;
+  --radius: 8px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#root {
+  height: 100%;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  padding: 16px 24px;
+  background: var(--panel-bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.header h1 {
+  font-size: 1.25rem;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.status-message {
+  padding: 40px;
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+.status-error {
+  color: var(--accent-unmatched);
+}
+
+/* Search */
+
+.search {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.search-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+}
+
+.search-results,
+.scan-panel {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  background: var(--panel-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  list-style: none;
+  margin: 0;
+  padding: 4px;
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.search-results button,
+.scan-row {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+  padding: 8px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.search-results button:hover,
+.scan-row:hover {
+  background: var(--bg);
+}
+
+.search-result-model {
+  font-weight: 600;
+}
+
+.search-result-meta {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+/* Plate scanner */
+
+.scan-button {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--panel-bg);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.scan-button:hover {
+  background: var(--bg);
+}
+
+.scan-button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* Visually hidden rather than display:none: a display:none file input is not
+   reliably click()-able from script on older WebKit, and the button above is
+   the only way to reach it. */
+.scan-file {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Shares the dropdown frame with .search-results; only the inset and the
+   stacking above that dropdown differ. */
+.scan-panel {
+  padding: 8px;
+  z-index: 20;
+}
+
+.scan-read {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 4px 4px 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.scan-read-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.scan-close {
+  border: none;
+  background: none;
+  font-size: 1.1rem;
+  line-height: 1;
+  padding: 2px 4px;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.scan-status {
+  margin: 0;
+  padding: 8px 4px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.scan-error {
+  color: var(--accent-unmatched);
+}
+
+.scan-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.scan-empty,
+.scan-hint {
+  margin: 0;
+  padding: 10px 4px;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.scan-foot {
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px solid var(--border);
+}
+
+.scan-web-button {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  background: none;
+  text-align: left;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.scan-web-button:hover {
+  background: var(--bg);
+}
+
+.scan-web-result {
+  display: block;
+  padding: 6px 4px;
+  font-size: 0.78rem;
+  color: var(--accent);
+}
+
+/* Layout */
+
+.layout {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.sidebar {
+  width: 280px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--border);
+  background: var(--panel-bg);
+  min-height: 0;
+}
+
+.sidebar-search {
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-tree {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 8px 0;
+}
+
+.nav-node {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 6px 12px 6px 0;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  font-size: 0.83rem;
+  color: var(--text);
+}
+
+.nav-node:hover {
+  background: var(--bg);
+}
+
+.nav-node-active {
+  background: #eef2ff;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.nav-caret,
+.nav-caret-placeholder {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-caret {
+  color: var(--text-muted);
+  font-size: 0.6rem;
+  border-radius: 3px;
+  transition: transform 0.12s;
+}
+
+.nav-caret:hover {
+  color: var(--text);
+}
+
+.nav-caret-expanded {
+  transform: rotate(90deg);
+}
+
+.nav-node-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+  flex: 1;
+}
+
+.nav-node-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nav-node-sublabel {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.main {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 20px 24px;
+}
+
+/* Diagram section */
+
+.diagram-heading {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+}
+
+.diagram-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.diagram-viewer {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.diagram-image-wrap {
+  position: relative;
+  display: inline-block;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #fff;
+}
+
+.diagram-image-wrap img {
+  display: block;
+  width: auto;
+  height: auto;
+  /* Cap to the viewport height (minus header/heading chrome) so the whole
+     diagram is visible without scrolling, instead of stretching to full
+     width and forcing a very long scroll on tall portrait scans. */
+  max-height: calc(100vh - 170px);
+  max-width: 100%;
+}
+
+.diagram-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.diagram-no-image {
+  padding: 40px;
+  text-align: center;
+  color: var(--text-muted);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+}
+
+.hotspot {
+  fill: rgba(37, 99, 235, 0.25);
+  stroke: var(--accent);
+  stroke-width: 0.3;
+  cursor: pointer;
+  transition: fill 0.1s;
+}
+
+.hotspot:hover {
+  fill: rgba(37, 99, 235, 0.45);
+}
+
+.hotspot-unmatched {
+  fill: rgba(220, 38, 38, 0.2);
+  stroke: var(--accent-unmatched);
+}
+
+.hotspot-active {
+  fill: rgba(37, 99, 235, 0.7);
+  stroke-width: 0.5;
+}
+
+/* Part panel */
+
+.panel {
+  flex: 0 0 320px;
+  width: 320px;
+  position: sticky;
+  top: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--panel-bg);
+  padding: 16px;
+}
+
+.panel-empty {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.panel-callout-number {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.panel-title {
+  margin: 4px 0 12px;
+  font-size: 1rem;
+}
+
+.panel-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+}
+
+.panel-label {
+  color: var(--text-muted);
+}
+
+.panel-price {
+  font-weight: 600;
+}
+
+/* The superseded number: present for reference, so it reads as secondary to
+   the replacement part number shown above it. */
+.panel-replaced {
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+
+.badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: #f3f4f6;
+  color: var(--text-muted);
+}
+
+.badge-PIA,
+.badge-in_stock {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.badge-NLA,
+.badge-NLO,
+.badge-discontinued {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.badge-NYA,
+.badge-backorder {
+  background: #fef9c3;
+  color: #a16207;
+}
+
+.buy-link {
+  display: block;
+  margin-top: 16px;
+  padding: 10px;
+  text-align: center;
+  background: var(--accent);
+  color: #fff;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.buy-link:hover {
+  opacity: 0.9;
+}
+
+.buy-link-inline {
+  display: inline-block;
+  padding: 3px 10px;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 0.76rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.buy-link-inline:hover {
+  opacity: 0.9;
+}
+
+/* Part list */
+
+.part-list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 24px 0 12px;
+}
+
+.part-list-heading {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.part-search-input {
+  width: 220px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+}
+
+/* Marks the parts the OCR pass never placed on the image — without it the
+   absence of a highlighted dot looks like a bug rather than a known gap. */
+.part-no-hotspot {
+  margin-left: 6px;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.part-list-empty {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.part-list {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--panel-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  font-size: 0.82rem;
+}
+
+.part-list th {
+  text-align: left;
+  background: var(--bg);
+  padding: 8px 10px;
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.part-list td {
+  padding: 8px 10px;
+  border-top: 1px solid var(--border);
+}
+
+.part-list tbody tr {
+  cursor: pointer;
+}
+
+.part-list tbody tr:hover {
+  background: var(--bg);
+}
+
+.part-list-row-active {
+  background: #eef2ff;
+}
+
+/* Chat widget */
+
+.chat-widget {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.chat-toggle {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.chat-toggle:hover {
+  opacity: 0.9;
+}
+
+.chat-panel {
+  width: 340px;
+  height: 440px;
+  display: flex;
+  flex-direction: column;
+  background: var(--panel-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.chat-panel-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.chat-model-badge {
+  font-size: 0.68rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  background: var(--bg);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.chat-close {
+  margin-left: auto;
+  border: none;
+  background: none;
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--text-muted);
+  padding: 2px 4px;
+}
+
+.chat-close:hover {
+  color: var(--text);
+}
+
+.chat-messages {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chat-empty {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.chat-bubble {
+  max-width: 85%;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 0.83rem;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* Assistant bubbles render Markdown blocks, so the bubble itself must not add
+   the newlines back; only paragraphs keep their own line breaks. The 85% cap
+   the other bubbles use is lifted here: it costs a source table ~50px of the
+   ~320px it has to work with. */
+.chat-bubble-assistant {
+  white-space: normal;
+  max-width: 100%;
+}
+
+.chat-p {
+  margin: 0 0 8px;
+  white-space: pre-wrap;
+}
+
+.chat-bubble > :last-child {
+  margin-bottom: 0;
+}
+
+.chat-heading {
+  font-weight: 600;
+  margin: 10px 0 6px;
+}
+
+.chat-bubble > .chat-heading:first-child {
+  margin-top: 0;
+}
+
+.chat-list {
+  margin: 0 0 8px;
+  padding-left: 18px;
+}
+
+.chat-list li {
+  margin-bottom: 3px;
+}
+
+.chat-bubble code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.92em;
+  background: rgba(0, 0, 0, 0.06);
+  padding: 1px 4px;
+  border-radius: 4px;
+}
+
+/* A four-column source table cannot fit a 340px panel, so it scrolls inside
+   the bubble rather than stretching it. */
+.chat-table-wrap {
+  overflow-x: auto;
+  margin: 0 0 8px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.chat-table {
+  border-collapse: collapse;
+  font-size: 0.75rem;
+  /* Size columns to their content and let the wrapper scroll, rather than
+     squeezing four columns into the panel width and wrapping every cell into
+     a tall stack. */
+  width: max-content;
+  min-width: 100%;
+}
+
+.chat-table th,
+.chat-table td {
+  border: 1px solid var(--border);
+  padding: 5px 7px;
+  text-align: left;
+  vertical-align: top;
+  white-space: normal;
+  /* Ceiling on a single column, so one verbose cell cannot push the table
+     several screens wide. */
+  max-width: 150px;
+}
+
+.chat-table th {
+  background: var(--bg);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Long words (part numbers, hosts) may break, but only as a last resort —
+   `break-all` chopped mid-token and made the URL column one character wide. */
+.chat-table td {
+  overflow-wrap: anywhere;
+}
+
+.chat-bubble-user {
+  align-self: flex-end;
+  background: var(--accent);
+  color: #fff;
+}
+
+.chat-bubble-assistant {
+  align-self: flex-start;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.chat-bubble-error {
+  align-self: stretch;
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.chat-link {
+  color: inherit;
+  text-decoration: underline;
+  word-break: break-all;
+}
+
+.chat-bubble-user .chat-link {
+  color: #fff;
+}
+
+.chat-bubble-status {
+  align-self: flex-start;
+  background: none;
+  color: var(--text-muted);
+  font-style: italic;
+  padding: 4px 2px;
+}
+
+.chat-input-row {
+  display: flex;
+  gap: 8px;
+  padding: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.chat-input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.83rem;
+}
+
+.chat-send {
+  padding: 8px 14px;
+  border: none;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.chat-send:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ==================================================================== */
+/* Mobile (<= 768px)                                                    */
+/*                                                                      */
+/* Additive only. Every rule above this line is the desktop layout and  */
+/* is left untouched, so nothing here can regress it. Elements that     */
+/* exist solely on mobile (.nav-toggle, .mobile-nav-*, .part-card-*,    */
+/* .diagram-stage, .hotspot-hit) are gated in JS by useIsMobile(), so   */
+/* their styles live entirely inside this block.                        */
+/* ==================================================================== */
+
+@media (max-width: 768px) {
+  /* --- Shell -------------------------------------------------------- */
+
+  .header {
+    padding: 10px 14px;
+    gap: 10px;
+  }
+
+  .header h1 {
+    font-size: 1rem;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .nav-toggle {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--panel-bg);
+    color: var(--text);
+    font-size: 1rem;
+    cursor: pointer;
+  }
+
+  /* Nav and content are alternating full-screen views, not columns. */
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex: 1;
+    border-right: none;
+  }
+
+  .sidebar:not(.sidebar-open) {
+    display: none;
+  }
+
+  .sidebar-open + .main {
+    display: none;
+  }
+
+  .main {
+    /* Bottom padding clears the floating chat button, so the last part card
+       can be scrolled out from under it. */
+    padding: 12px 12px calc(76px + env(safe-area-inset-bottom));
+  }
+
+  .status-message {
+    padding: 28px 14px;
+  }
+
+  /* 16px is the floor: anything smaller and iOS zooms the page on focus. */
+  .search-input,
+  .part-search-input,
+  .chat-input {
+    font-size: 16px;
+    padding: 11px 12px;
+  }
+
+  .search-results button,
+  .scan-row {
+    padding: 12px 10px;
+    font-size: 0.95rem;
+  }
+
+  /* The shared 320px desktop ceiling cuts off the read-out plus six rows plus
+     the web-search footer. 70dvh is what the part sheet already uses. */
+  .scan-panel {
+    max-height: 70dvh;
+  }
+
+  .scan-close {
+    width: 44px;
+    height: 44px;
+  }
+
+  /* --- Drill-down navigation ---------------------------------------- */
+
+  .mobile-nav {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .mobile-nav-header {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 48px;
+    padding: 4px 14px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .mobile-nav-back {
+    width: 44px;
+    height: 44px;
+    margin-left: -12px;
+    flex-shrink: 0;
+    border: none;
+    background: none;
+    color: var(--accent);
+    font-size: 1.7rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .mobile-nav-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .mobile-nav-list {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .mobile-nav-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 52px;
+    padding: 10px 14px;
+    border: none;
+    border-bottom: 1px solid var(--border);
+    background: var(--panel-bg);
+    text-align: left;
+    color: var(--text);
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+
+  .mobile-nav-row-active {
+    background: #eef2ff;
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .mobile-nav-row-text {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .mobile-nav-row-label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .mobile-nav-row-sublabel {
+    font-size: 0.72rem;
+    font-weight: 400;
+    color: var(--text-muted);
+  }
+
+  .mobile-nav-row-meta,
+  .mobile-nav-chevron {
+    flex-shrink: 0;
+    color: var(--text-muted);
+  }
+
+  .mobile-nav-row-meta {
+    font-size: 0.8rem;
+  }
+
+  .mobile-nav-chevron {
+    font-size: 1.2rem;
+  }
+
+  .mobile-nav-empty {
+    padding: 24px 14px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+  }
+
+  /* --- Diagram stage ------------------------------------------------- */
+
+  .diagram-heading {
+    font-size: 0.95rem;
+  }
+
+  /* The part panel is a fixed sheet on mobile, so the row layout the two
+     shared on desktop no longer applies. */
+  .diagram-content,
+  .diagram-viewer {
+    display: block;
+  }
+
+  .diagram-stage {
+    --stage-h: 58dvh;
+    position: relative;
+    height: var(--stage-h);
+    overflow: hidden;
+    /* Hand every gesture to usePanZoom; without this the browser claims the
+       drag for scrolling and pinching zooms the whole page. */
+    touch-action: none;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: #fff;
+  }
+
+  .diagram-pan {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* usePanZoom's zoom-about-a-point arithmetic assumes this origin. */
+    transform-origin: 0 0;
+    will-change: transform;
+  }
+
+  .diagram-stage .diagram-image-wrap {
+    border: none;
+    border-radius: 0;
+  }
+
+  .diagram-stage .diagram-image-wrap img {
+    max-height: var(--stage-h);
+    max-width: 100%;
+  }
+
+  /* Transparent, not `fill: none` — a none-filled circle is not hit-tested. */
+  .hotspot-hit {
+    fill: transparent;
+    cursor: pointer;
+  }
+
+  .diagram-hint {
+    margin: 8px 0 0;
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+
+  /* --- Part panel as a bottom sheet ---------------------------------- */
+
+  .panel {
+    position: fixed;
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 200;
+    width: auto;
+    flex: none;
+    max-height: 70dvh;
+    overflow-y: auto;
+    border: none;
+    border-top: 1px solid var(--border);
+    border-radius: 16px 16px 0 0;
+    box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.18);
+    padding: 0 16px calc(16px + env(safe-area-inset-bottom));
+  }
+
+  .panel-sheet-head {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    margin: 0 -16px 4px;
+  }
+
+  .panel-handle {
+    width: 36px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border);
+  }
+
+  .ask-link {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--panel-bg);
+    color: var(--accent);
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .panel-close {
+    position: absolute;
+    top: 0;
+    right: 6px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: none;
+    color: var(--text-muted);
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  /* --- Part cards ----------------------------------------------------- */
+
+  .part-list-header {
+    margin: 18px 0 10px;
+  }
+
+  /* Stacks: at this width the input takes the row under the heading. */
+  .part-search-input {
+    width: 100%;
+  }
+
+  .part-cards {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .part-card {
+    padding: 12px 14px;
+    background: var(--panel-bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+  }
+
+  .part-card-active {
+    border-color: var(--accent);
+    background: #eef2ff;
+  }
+
+  .part-card-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+
+  .part-card-meta {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+  }
+
+  .part-card-number {
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  .part-card-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .part-card-price {
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .part-card .buy-link {
+    margin-top: 12px;
+    padding: 12px;
+  }
+
+  /* --- Chat ----------------------------------------------------------- */
+
+  .chat-widget {
+    left: 12px;
+    right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    align-items: stretch;
+  }
+
+  .chat-panel {
+    width: auto;
+    height: 72dvh;
+  }
+
+  .chat-toggle {
+    align-self: flex-end;
+    min-height: 44px;
+    padding: 12px 20px;
+  }
+
+  /* The part sheet owns the bottom of the screen while it is open. */
+  .app-sheet-open .chat-widget {
+    display: none;
+  }
+
+  .chat-close {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* Access gate */
+
+.access-gate {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  padding: 24px;
+  gap: 16px;
+}
+
+.access-gate h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.access-gate form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 320px;
+}
+
+.access-gate label {
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.access-code-input {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 1.1rem;
+  text-align: center;
+  letter-spacing: 0.12em;
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+
+.access-gate button {
+  padding: 10px 12px;
+  border: none;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.access-gate button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.access-gate .status-error {
+  margin: 0;
+  text-align: center;
+}

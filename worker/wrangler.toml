@@ -1,0 +1,98 @@
+# One Worker serves both the API and the built SPA, so the frontend calls
+# relative /api/* paths: no API base URL to configure and no CORS.
+#
+# Three configurations:
+#   (top level)    `npx wrangler dev`, against docker compose (see ../README.md)
+#   [env.demo]     synthetic catalog, capped chat/scan, no web search
+#   [env.private]  the real catalog; its retailer is a secret
+#
+# Always deploy with --env: `npx wrangler deploy --env demo`.
+#
+# Secrets (`npx wrangler secret put <NAME> --env <env>`; locally, .dev.vars):
+#   DATABASE_URL    Neon pooled connection string
+#   GROQ_API_KEY    chat (/api/chat) and rating-plate reading (/api/scan)
+#   ACCESS_CODE     the shared access code, XXXXX-XXXXX; rotating it signs everyone out
+#   SESSION_SECRET  signs the session cookie (openssl rand -hex 32)
+#   SEARCH_API_KEY  Brave web search (private only)
+#   RETAILER        private only: whose listings to show
+
+name = "appliance-parts-local"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "../web/dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[vars]
+RETAILER = "partshub"
+# docker compose's Neon HTTP proxy; DATABASE_URL in .dev.vars points at its Postgres.
+NEON_HTTP_ENDPOINT = "http://db.localtest.me:4444/sql"
+GROQ_MODEL = "openai/gpt-oss-20b"
+GROQ_VISION_MODEL = "qwen/qwen3.8-27b"
+SEARCH_ENABLED = "false"
+CHAT_DAILY_CAP = "30"
+SCAN_DAILY_CAP = "10"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "appliance-parts-demo"   # simulated locally under .wrangler/
+
+[[kv_namespaces]]
+binding = "USAGE"
+id = "local-usage"                     # simulated locally
+
+[[ratelimits]]
+name = "AUTH_LIMITER"
+namespace_id = "1001"
+simple = { limit = 10, period = 60 }
+
+# --- demo: the synthetic catalog, shareable with a code -----------------------------------
+
+[env.demo]
+name = "appliance-parts-demo"
+
+[env.demo.vars]
+RETAILER = "partshub"
+# Groq retires model ids now and then; keep them here so that is a config change.
+# openai/gpt-oss-20b is text-only, so plate reading needs a vision model.
+GROQ_MODEL = "openai/gpt-oss-20b"
+GROQ_VISION_MODEL = "qwen/qwen3.8-27b"
+SEARCH_ENABLED = "false"
+CHAT_DAILY_CAP = "30"
+SCAN_DAILY_CAP = "10"
+
+[[env.demo.r2_buckets]]
+binding = "BUCKET"
+bucket_name = "appliance-parts-demo"
+
+[[env.demo.kv_namespaces]]
+binding = "USAGE"
+# `npx wrangler kv namespace create USAGE --env demo` prints the id to put here.
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[[env.demo.ratelimits]]
+name = "AUTH_LIMITER"
+namespace_id = "1001"
+simple = { limit = 10, period = 60 }
+
+# --- private: the real catalog, for the two of us -----------------------------------------
+
+[env.private]
+name = "appliance-parts"
+
+[env.private.vars]
+GROQ_MODEL = "openai/gpt-oss-20b"
+GROQ_VISION_MODEL = "qwen/qwen3.8-27b"
+SEARCH_ENABLED = "true"
+
+[[env.private.r2_buckets]]
+binding = "BUCKET"
+bucket_name = "appliance-parts-dev"
+
+[[env.private.ratelimits]]
+name = "AUTH_LIMITER"
+namespace_id = "1002"
+simple = { limit = 10, period = 60 }

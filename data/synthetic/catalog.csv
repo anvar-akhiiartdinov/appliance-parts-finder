@@ -1,0 +1,661 @@
+model_number,brand,diagram_id,page_name,callout_number,part_number,title,part_url,price,availability_status,replaced_by,image_path
+NVW4510SW0,Norvik,NV240196-00001,CABINET & TOP PANEL,102,N99900038,Top panel,https://example.com/parts/N99900038,45.96,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00001.png
+NVW4510SW0,Norvik,NV240196-00001,CABINET & TOP PANEL,103,N87261350,Lid,https://example.com/parts/N87261350,157.12,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00001.png
+NVW4510SW0,Norvik,NV240196-00001,CABINET & TOP PANEL,104,N86271477,Lid hinge,https://example.com/parts/N86271477,184.19,discontinued,N83450280,images/Norvik/NVW4510SW0/diagrams/NV240196-00001.png
+NVW4510SW0,Norvik,NV240196-00001,CABINET & TOP PANEL,105,N32262754,Lid switch,https://example.com/parts/N32262754,33.54,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00001.png
+NVW4510SW0,Norvik,NV240196-00001,CABINET & TOP PANEL,107,N51969730,Cabinet,https://example.com/parts/N51969730,152.08,discontinued,N36543893,images/Norvik/NVW4510SW0/diagrams/NV240196-00001.png
+NVW4510SW0,Norvik,NV240196-00001,CABINET & TOP PANEL,108,N90371788,Front panel,https://example.com/parts/N90371788,129.42,discontinued,,images/Norvik/NVW4510SW0/diagrams/NV240196-00001.png
+NVW4510SW0,Norvik,NV240196-00001,CABINET & TOP PANEL,109,N29383189,Rear panel,https://example.com/parts/N29383189,38.73,backorder,,images/Norvik/NVW4510SW0/diagrams/NV240196-00001.png
+NVW4510SW0,Norvik,NV240196-00001,CABINET & TOP PANEL,110,N76740356,Leveling leg,https://example.com/parts/N76740356,14.47,backorder,,images/Norvik/NVW4510SW0/diagrams/NV240196-00001.png
+NVW4510SW0,Norvik,NV240196-00001,CABINET & TOP PANEL,111,N45297276,Hinge pin,https://example.com/parts/N45297276,13.23,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00001.png
+NVW4510SW0,Norvik,NV240196-00001,CABINET & TOP PANEL,112,N95131183,Panel clip,https://example.com/parts/N95131183,155.19,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00001.png
+NVW4510SW0,Norvik,NV240196-00001,CABINET & TOP PANEL,113,N93771527,Bumper,https://example.com/parts/N93771527,12.22,backorder,,images/Norvik/NVW4510SW0/diagrams/NV240196-00001.png
+NVW4510SW0,Norvik,NV240196-00001,CABINET & TOP PANEL,115,N66105130,Spacer,https://example.com/parts/N66105130,9.37,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00001.png
+NVW4510SW0,Norvik,NV240196-00001,CABINET & TOP PANEL,116,N33296342,Wire tie,https://example.com/parts/N33296342,7.66,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00001.png
+NVW4510SW0,Norvik,NV240196-00001,CABINET & TOP PANEL,118,N16577822,"Screw, hex 1/4-20",https://example.com/parts/N16577822,2.61,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00001.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,201,N86450666,Outer tub,https://example.com/parts/N86450666,32.34,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,202,N26930531,Inner basket,https://example.com/parts/N26930531,114.98,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,203,N99867339,Drive motor,https://example.com/parts/N99867339,112.07,backorder,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,204,N60438842,Motor mount,https://example.com/parts/N60438842,147.25,backorder,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,205,N59012349,Shock absorber,https://example.com/parts/N59012349,12.00,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,206,N37919002,Suspension rod,https://example.com/parts/N37919002,7.09,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,208,N59245064,Tub seal,https://example.com/parts/N59245064,53.78,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,209,N67641053,Tub bearing,https://example.com/parts/N67641053,43.27,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,210,N41273086,Drive pulley,https://example.com/parts/N41273086,12.48,backorder,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,212,N17110862,Drive belt,https://example.com/parts/N17110862,15.84,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,214,N15626315,Basket nut,https://example.com/parts/N15626315,139.98,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,215,N47743928,Snap rivet,https://example.com/parts/N47743928,12.01,backorder,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,216,N93771527,Bumper,https://example.com/parts/N93771527,12.22,backorder,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,217,N16577822,"Screw, hex 1/4-20",https://example.com/parts/N16577822,2.61,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,219,N33296342,Wire tie,https://example.com/parts/N33296342,7.66,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,221,N75439963,Wiring label,https://example.com/parts/N75439963,9.43,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,223,N66105130,Spacer,https://example.com/parts/N66105130,9.37,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,224,N11669414,"Washer, flat",https://example.com/parts/N11669414,3.90,backorder,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,225,N90103928,Mounting bracket,https://example.com/parts/N90103928,48.03,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,226,N55967608,Insulation,https://example.com/parts/N55967608,133.52,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,227,N86403803,Ground strap,https://example.com/parts/N86403803,49.89,backorder,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,228,N91740751,"Screw, #8 x 1/2 in",https://example.com/parts/N91740751,8.37,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,229,N55235100,"Nut, hex",https://example.com/parts/N55235100,14.13,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,230,N99160562,Retaining clip,https://example.com/parts/N99160562,12.22,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,231,N18926456,Foam pad,https://example.com/parts/N18926456,3.95,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00002,TUB & MOTOR,232,N33037357,Grommet,https://example.com/parts/N33037357,7.41,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00002.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,302,N89217166,Main control board,https://example.com/parts/N89217166,127.15,discontinued,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,303,N16697708,User interface board,https://example.com/parts/N16697708,308.59,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,304,N54419944,Cycle selector knob,https://example.com/parts/N54419944,34.16,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,305,N62880379,Temperature knob,https://example.com/parts/N62880379,39.12,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,306,N54402007,Console,https://example.com/parts/N54402007,146.77,backorder,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,307,N85661659,Pressure switch,https://example.com/parts/N85661659,10.95,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,308,N73005921,Wire harness,https://example.com/parts/N73005921,63.79,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,309,N98223630,Button set,https://example.com/parts/N98223630,11.78,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,310,N66105130,Spacer,https://example.com/parts/N66105130,9.37,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,311,N86403803,Ground strap,https://example.com/parts/N86403803,49.89,backorder,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,312,N55967608,Insulation,https://example.com/parts/N55967608,133.52,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,313,N18926456,Foam pad,https://example.com/parts/N18926456,3.95,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,314,N55235100,"Nut, hex",https://example.com/parts/N55235100,14.13,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,315,N33037357,Grommet,https://example.com/parts/N33037357,7.41,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,316,N75439963,Wiring label,https://example.com/parts/N75439963,9.43,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,317,N99160562,Retaining clip,https://example.com/parts/N99160562,12.22,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,318,N47743928,Snap rivet,https://example.com/parts/N47743928,12.01,backorder,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,319,N93771527,Bumper,https://example.com/parts/N93771527,12.22,backorder,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,320,N90103928,Mounting bracket,https://example.com/parts/N90103928,48.03,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,322,N33296342,Wire tie,https://example.com/parts/N33296342,7.66,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,323,N16577822,"Screw, hex 1/4-20",https://example.com/parts/N16577822,2.61,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,324,N91740751,"Screw, #8 x 1/2 in",https://example.com/parts/N91740751,8.37,in_stock,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW0,Norvik,NV240196-00003,CONTROLS,325,N11669414,"Washer, flat",https://example.com/parts/N11669414,3.90,backorder,,images/Norvik/NVW4510SW0/diagrams/NV240196-00003.png
+NVW4510SW1,Norvik,NV240240-00001,CABINET & TOP PANEL,101,N97147401,Top panel,https://example.com/parts/N97147401,62.01,discontinued,N74419453,images/Norvik/NVW4510SW1/diagrams/NV240240-00001.png
+NVW4510SW1,Norvik,NV240240-00001,CABINET & TOP PANEL,102,N87261350,Lid,https://example.com/parts/N87261350,157.12,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00001.png
+NVW4510SW1,Norvik,NV240240-00001,CABINET & TOP PANEL,103,N86271477,Lid hinge,https://example.com/parts/N86271477,184.19,discontinued,N83450280,images/Norvik/NVW4510SW1/diagrams/NV240240-00001.png
+NVW4510SW1,Norvik,NV240240-00001,CABINET & TOP PANEL,104,N32262754,Lid switch,https://example.com/parts/N32262754,33.54,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00001.png
+NVW4510SW1,Norvik,NV240240-00001,CABINET & TOP PANEL,105,N51969730,Cabinet,https://example.com/parts/N51969730,152.08,discontinued,N36543893,images/Norvik/NVW4510SW1/diagrams/NV240240-00001.png
+NVW4510SW1,Norvik,NV240240-00001,CABINET & TOP PANEL,107,N90371788,Front panel,https://example.com/parts/N90371788,129.42,discontinued,,images/Norvik/NVW4510SW1/diagrams/NV240240-00001.png
+NVW4510SW1,Norvik,NV240240-00001,CABINET & TOP PANEL,108,N29383189,Rear panel,https://example.com/parts/N29383189,38.73,backorder,,images/Norvik/NVW4510SW1/diagrams/NV240240-00001.png
+NVW4510SW1,Norvik,NV240240-00001,CABINET & TOP PANEL,109,N76740356,Leveling leg,https://example.com/parts/N76740356,14.47,backorder,,images/Norvik/NVW4510SW1/diagrams/NV240240-00001.png
+NVW4510SW1,Norvik,NV240240-00001,CABINET & TOP PANEL,110,N45297276,Hinge pin,https://example.com/parts/N45297276,13.23,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00001.png
+NVW4510SW1,Norvik,NV240240-00001,CABINET & TOP PANEL,111,N95131183,Panel clip,https://example.com/parts/N95131183,155.19,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00001.png
+NVW4510SW1,Norvik,NV240240-00001,CABINET & TOP PANEL,113,N75439963,Wiring label,https://example.com/parts/N75439963,9.43,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00001.png
+NVW4510SW1,Norvik,NV240240-00001,CABINET & TOP PANEL,115,N18926456,Foam pad,https://example.com/parts/N18926456,3.95,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00001.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,201,N86450666,Outer tub,https://example.com/parts/N86450666,32.34,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,202,N52889496,Inner basket,https://example.com/parts/N52889496,171.62,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,203,N11003515,Drive motor,https://example.com/parts/N11003515,225.67,discontinued,N84844823,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,204,N60438842,Motor mount,https://example.com/parts/N60438842,147.25,backorder,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,205,N59012349,Shock absorber,https://example.com/parts/N59012349,12.00,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,206,N77988502,Suspension rod,https://example.com/parts/N77988502,7.45,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,208,N59245064,Tub seal,https://example.com/parts/N59245064,53.78,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,209,N67641053,Tub bearing,https://example.com/parts/N67641053,43.27,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,211,N42558871,Drive pulley,https://example.com/parts/N42558871,30.22,discontinued,N57494494,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,212,N17110862,Drive belt,https://example.com/parts/N17110862,15.84,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,213,N15626315,Basket nut,https://example.com/parts/N15626315,139.98,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,214,N55967608,Insulation,https://example.com/parts/N55967608,133.52,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,215,N75439963,Wiring label,https://example.com/parts/N75439963,9.43,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,216,N93771527,Bumper,https://example.com/parts/N93771527,12.22,backorder,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,217,N11669414,"Washer, flat",https://example.com/parts/N11669414,3.90,backorder,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,218,N66105130,Spacer,https://example.com/parts/N66105130,9.37,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,219,N55235100,"Nut, hex",https://example.com/parts/N55235100,14.13,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,220,N33037357,Grommet,https://example.com/parts/N33037357,7.41,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,221,N86403803,Ground strap,https://example.com/parts/N86403803,49.89,backorder,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,222,N16577822,"Screw, hex 1/4-20",https://example.com/parts/N16577822,2.61,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,223,N47743928,Snap rivet,https://example.com/parts/N47743928,12.01,backorder,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,224,N33296342,Wire tie,https://example.com/parts/N33296342,7.66,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,225,N90103928,Mounting bracket,https://example.com/parts/N90103928,48.03,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,227,N99160562,Retaining clip,https://example.com/parts/N99160562,12.22,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,229,N91740751,"Screw, #8 x 1/2 in",https://example.com/parts/N91740751,8.37,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00002,TUB & MOTOR,230,N18926456,Foam pad,https://example.com/parts/N18926456,3.95,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00002.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,301,N89217166,Main control board,https://example.com/parts/N89217166,127.15,discontinued,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,302,N16697708,User interface board,https://example.com/parts/N16697708,308.59,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,303,N54419944,Cycle selector knob,https://example.com/parts/N54419944,34.16,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,304,N62880379,Temperature knob,https://example.com/parts/N62880379,39.12,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,305,N54402007,Console,https://example.com/parts/N54402007,146.77,backorder,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,306,N28373213,Pressure switch,https://example.com/parts/N28373213,9.46,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,307,N73005921,Wire harness,https://example.com/parts/N73005921,63.79,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,309,N98223630,Button set,https://example.com/parts/N98223630,11.78,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,310,N99160562,Retaining clip,https://example.com/parts/N99160562,12.22,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,311,N33296342,Wire tie,https://example.com/parts/N33296342,7.66,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,312,N75439963,Wiring label,https://example.com/parts/N75439963,9.43,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,314,N47743928,Snap rivet,https://example.com/parts/N47743928,12.01,backorder,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,315,N86403803,Ground strap,https://example.com/parts/N86403803,49.89,backorder,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,316,N11669414,"Washer, flat",https://example.com/parts/N11669414,3.90,backorder,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,317,N16577822,"Screw, hex 1/4-20",https://example.com/parts/N16577822,2.61,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,319,N91740751,"Screw, #8 x 1/2 in",https://example.com/parts/N91740751,8.37,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,320,N55967608,Insulation,https://example.com/parts/N55967608,133.52,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,322,N66105130,Spacer,https://example.com/parts/N66105130,9.37,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,323,N18926456,Foam pad,https://example.com/parts/N18926456,3.95,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,324,N93771527,Bumper,https://example.com/parts/N93771527,12.22,backorder,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,326,N55235100,"Nut, hex",https://example.com/parts/N55235100,14.13,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,328,N33037357,Grommet,https://example.com/parts/N33037357,7.41,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NVW4510SW1,Norvik,NV240240-00003,CONTROLS,329,N90103928,Mounting bracket,https://example.com/parts/N90103928,48.03,in_stock,,images/Norvik/NVW4510SW1/diagrams/NV240240-00003.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,101,N60537771,Top panel,https://example.com/parts/N60537771,68.77,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,103,N50687782,Front panel,https://example.com/parts/N50687782,109.65,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,104,N38458339,Door,https://example.com/parts/N38458339,182.27,discontinued,N65473260,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,105,N10113022,Door switch,https://example.com/parts/N10113022,80.05,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,106,N64395932,Door hinge,https://example.com/parts/N64395932,24.63,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,107,N18384237,Door catch,https://example.com/parts/N18384237,109.56,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,108,N97964634,Lint screen,https://example.com/parts/N97964634,105.10,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,109,N84695609,Lint screen housing,https://example.com/parts/N84695609,173.43,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,110,N64862906,Leveling leg,https://example.com/parts/N64862906,12.13,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,111,N18926456,Foam pad,https://example.com/parts/N18926456,3.95,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,112,N33296342,Wire tie,https://example.com/parts/N33296342,7.66,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,113,N75439963,Wiring label,https://example.com/parts/N75439963,9.43,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,114,N66105130,Spacer,https://example.com/parts/N66105130,9.37,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,115,N91740751,"Screw, #8 x 1/2 in",https://example.com/parts/N91740751,8.37,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,116,N90103928,Mounting bracket,https://example.com/parts/N90103928,48.03,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,117,N11669414,"Washer, flat",https://example.com/parts/N11669414,3.90,backorder,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,118,N93771527,Bumper,https://example.com/parts/N93771527,12.22,backorder,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,119,N55235100,"Nut, hex",https://example.com/parts/N55235100,14.13,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,120,N33037357,Grommet,https://example.com/parts/N33037357,7.41,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,121,N47743928,Snap rivet,https://example.com/parts/N47743928,12.01,backorder,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00001,CABINET,122,N16577822,"Screw, hex 1/4-20",https://example.com/parts/N16577822,2.61,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00001.png
+NED5200GR0,Norvik,NV240361-00002,DRUM & BELT,202,N22971221,Drum,https://example.com/parts/N22971221,53.19,backorder,,images/Norvik/NED5200GR0/diagrams/NV240361-00002.png
+NED5200GR0,Norvik,NV240361-00002,DRUM & BELT,203,N89647926,Drive belt,https://example.com/parts/N89647926,11.15,discontinued,N83344304,images/Norvik/NED5200GR0/diagrams/NV240361-00002.png
+NED5200GR0,Norvik,NV240361-00002,DRUM & BELT,204,N95571232,Idler pulley,https://example.com/parts/N95571232,35.88,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00002.png
+NED5200GR0,Norvik,NV240361-00002,DRUM & BELT,205,N82697710,Drum roller,https://example.com/parts/N82697710,11.65,discontinued,N85231373,images/Norvik/NED5200GR0/diagrams/NV240361-00002.png
+NED5200GR0,Norvik,NV240361-00002,DRUM & BELT,206,N63571196,Drum glide,https://example.com/parts/N63571196,26.80,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00002.png
+NED5200GR0,Norvik,NV240361-00002,DRUM & BELT,207,N53515899,Rear drum seal,https://example.com/parts/N53515899,12.17,discontinued,,images/Norvik/NED5200GR0/diagrams/NV240361-00002.png
+NED5200GR0,Norvik,NV240361-00002,DRUM & BELT,208,N82582195,Front drum seal,https://example.com/parts/N82582195,22.99,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00002.png
+NED5200GR0,Norvik,NV240361-00002,DRUM & BELT,209,N27626424,Blower wheel,https://example.com/parts/N27626424,35.13,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00002.png
+NED5200GR0,Norvik,NV240361-00002,DRUM & BELT,210,N53474723,Drive motor,https://example.com/parts/N53474723,115.74,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00002.png
+NED5200GR0,Norvik,NV240361-00002,DRUM & BELT,211,N91740751,"Screw, #8 x 1/2 in",https://example.com/parts/N91740751,8.37,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00002.png
+NED5200GR0,Norvik,NV240361-00002,DRUM & BELT,212,N33037357,Grommet,https://example.com/parts/N33037357,7.41,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00002.png
+NED5200GR0,Norvik,NV240361-00002,DRUM & BELT,213,N16577822,"Screw, hex 1/4-20",https://example.com/parts/N16577822,2.61,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00002.png
+NED5200GR0,Norvik,NV240361-00002,DRUM & BELT,214,N11669414,"Washer, flat",https://example.com/parts/N11669414,3.90,backorder,,images/Norvik/NED5200GR0/diagrams/NV240361-00002.png
+NED5200GR0,Norvik,NV240361-00002,DRUM & BELT,216,N99160562,Retaining clip,https://example.com/parts/N99160562,12.22,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00002.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,301,N39262518,Heating element,https://example.com/parts/N39262518,23.87,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,302,N45219704,Thermal fuse,https://example.com/parts/N45219704,31.78,discontinued,N84903534,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,303,N24930671,High-limit thermostat,https://example.com/parts/N24930671,30.57,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,304,N32386879,Cycling thermostat,https://example.com/parts/N32386879,14.64,backorder,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,305,N32852553,Thermistor,https://example.com/parts/N32852553,15.94,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,306,N33368459,Heater housing,https://example.com/parts/N33368459,124.12,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,307,N33399604,Terminal block,https://example.com/parts/N33399604,5.35,backorder,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,309,N55967608,Insulation,https://example.com/parts/N55967608,133.52,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,311,N66105130,Spacer,https://example.com/parts/N66105130,9.37,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,312,N86403803,Ground strap,https://example.com/parts/N86403803,49.89,backorder,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,313,N99160562,Retaining clip,https://example.com/parts/N99160562,12.22,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,314,N33037357,Grommet,https://example.com/parts/N33037357,7.41,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,315,N16577822,"Screw, hex 1/4-20",https://example.com/parts/N16577822,2.61,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,316,N55235100,"Nut, hex",https://example.com/parts/N55235100,14.13,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,317,N93771527,Bumper,https://example.com/parts/N93771527,12.22,backorder,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,318,N18926456,Foam pad,https://example.com/parts/N18926456,3.95,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,319,N11669414,"Washer, flat",https://example.com/parts/N11669414,3.90,backorder,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,320,N33296342,Wire tie,https://example.com/parts/N33296342,7.66,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,322,N75439963,Wiring label,https://example.com/parts/N75439963,9.43,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,324,N91740751,"Screw, #8 x 1/2 in",https://example.com/parts/N91740751,8.37,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,325,N90103928,Mounting bracket,https://example.com/parts/N90103928,48.03,in_stock,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NED5200GR0,Norvik,NV240361-00003,HEATER & THERMOSTATS,326,N47743928,Snap rivet,https://example.com/parts/N47743928,12.01,backorder,,images/Norvik/NED5200GR0/diagrams/NV240361-00003.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,101,N22227275,Leveling roller,https://example.com/parts/N22227275,12.30,discontinued,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,102,N46070208,Toe grille,https://example.com/parts/N46070208,95.51,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,104,N24825892,Condenser coil,https://example.com/parts/N24825892,28.77,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,105,N46952719,Condenser fan motor,https://example.com/parts/N46952719,95.09,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,106,N79115045,Compressor,https://example.com/parts/N79115045,71.17,discontinued,N66978313,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,107,N51061186,Start relay,https://example.com/parts/N51061186,14.39,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,108,N81461193,Drain pan,https://example.com/parts/N81461193,184.38,discontinued,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,110,N38715881,Top hinge,https://example.com/parts/N38715881,5.56,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,111,N44221301,Bottom hinge,https://example.com/parts/N44221301,2.98,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,113,N47743928,Snap rivet,https://example.com/parts/N47743928,12.01,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,114,N33296342,Wire tie,https://example.com/parts/N33296342,7.66,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,116,N91740751,"Screw, #8 x 1/2 in",https://example.com/parts/N91740751,8.37,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,117,N55235100,"Nut, hex",https://example.com/parts/N55235100,14.13,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,118,N75439963,Wiring label,https://example.com/parts/N75439963,9.43,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,119,N86403803,Ground strap,https://example.com/parts/N86403803,49.89,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,120,N33037357,Grommet,https://example.com/parts/N33037357,7.41,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,121,N90103928,Mounting bracket,https://example.com/parts/N90103928,48.03,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00001,CABINET,122,N55967608,Insulation,https://example.com/parts/N55967608,133.52,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00001.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,201,N38938605,Fresh food door gasket,https://example.com/parts/N38938605,38.70,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,202,N47514870,Freezer door gasket,https://example.com/parts/N47514870,36.16,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,203,N33134776,Door bin,https://example.com/parts/N33134776,38.28,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,204,N49166840,Door handle,https://example.com/parts/N49166840,52.50,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,205,N79891710,Door shelf,https://example.com/parts/N79891710,142.48,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,206,N39347763,Door stop,https://example.com/parts/N39347763,137.98,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,208,N68242109,Hinge cover,https://example.com/parts/N68242109,120.81,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,210,N55235100,"Nut, hex",https://example.com/parts/N55235100,14.13,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,211,N33296342,Wire tie,https://example.com/parts/N33296342,7.66,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,213,N33037357,Grommet,https://example.com/parts/N33037357,7.41,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,214,N55967608,Insulation,https://example.com/parts/N55967608,133.52,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,215,N16577822,"Screw, hex 1/4-20",https://example.com/parts/N16577822,2.61,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,216,N99160562,Retaining clip,https://example.com/parts/N99160562,12.22,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,217,N75439963,Wiring label,https://example.com/parts/N75439963,9.43,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,219,N86403803,Ground strap,https://example.com/parts/N86403803,49.89,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,220,N11669414,"Washer, flat",https://example.com/parts/N11669414,3.90,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,221,N93771527,Bumper,https://example.com/parts/N93771527,12.22,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,222,N47743928,Snap rivet,https://example.com/parts/N47743928,12.01,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,224,N91740751,"Screw, #8 x 1/2 in",https://example.com/parts/N91740751,8.37,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00002,DOORS,226,N90103928,Mounting bracket,https://example.com/parts/N90103928,48.03,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00002.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,301,N10630475,Ice maker assembly,https://example.com/parts/N10630475,266.01,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,302,N95819039,Water inlet valve,https://example.com/parts/N95819039,56.26,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,303,N24076904,Fill tube,https://example.com/parts/N24076904,40.02,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,304,N34442815,Ice bucket,https://example.com/parts/N34442815,29.74,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,306,N78935903,Auger motor,https://example.com/parts/N78935903,77.53,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,307,N91120140,Water filter,https://example.com/parts/N91120140,40.05,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,308,N99481118,Filter housing,https://example.com/parts/N99481118,16.64,discontinued,N67861383,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,309,N99160562,Retaining clip,https://example.com/parts/N99160562,12.22,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,311,N86403803,Ground strap,https://example.com/parts/N86403803,49.89,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,313,N91740751,"Screw, #8 x 1/2 in",https://example.com/parts/N91740751,8.37,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,315,N75439963,Wiring label,https://example.com/parts/N75439963,9.43,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,316,N55967608,Insulation,https://example.com/parts/N55967608,133.52,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,317,N11669414,"Washer, flat",https://example.com/parts/N11669414,3.90,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,318,N55235100,"Nut, hex",https://example.com/parts/N55235100,14.13,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,319,N18926456,Foam pad,https://example.com/parts/N18926456,3.95,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,320,N90103928,Mounting bracket,https://example.com/parts/N90103928,48.03,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,321,N16577822,"Screw, hex 1/4-20",https://example.com/parts/N16577822,2.61,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,322,N47743928,Snap rivet,https://example.com/parts/N47743928,12.01,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,323,N66105130,Spacer,https://example.com/parts/N66105130,9.37,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,325,N33296342,Wire tie,https://example.com/parts/N33296342,7.66,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,327,N33037357,Grommet,https://example.com/parts/N33037357,7.41,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00003,ICE MAKER,328,N93771527,Bumper,https://example.com/parts/N93771527,12.22,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00003.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,401,N86230297,Glass shelf,https://example.com/parts/N86230297,136.20,discontinued,N75774025,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,402,N96360684,Crisper drawer,https://example.com/parts/N96360684,51.85,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,403,N11846882,Crisper cover,https://example.com/parts/N11846882,59.69,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,404,N37291771,Deli drawer,https://example.com/parts/N37291771,39.17,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,405,N87080661,Drawer slide,https://example.com/parts/N87080661,142.97,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,406,N76644702,Shelf bracket,https://example.com/parts/N76644702,152.43,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,407,N65904667,LED light module,https://example.com/parts/N65904667,44.33,discontinued,N63276665,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,408,N33296342,Wire tie,https://example.com/parts/N33296342,7.66,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,410,N99160562,Retaining clip,https://example.com/parts/N99160562,12.22,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,412,N66105130,Spacer,https://example.com/parts/N66105130,9.37,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,414,N93771527,Bumper,https://example.com/parts/N93771527,12.22,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,415,N55967608,Insulation,https://example.com/parts/N55967608,133.52,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,417,N86403803,Ground strap,https://example.com/parts/N86403803,49.89,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,419,N91740751,"Screw, #8 x 1/2 in",https://example.com/parts/N91740751,8.37,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,420,N18926456,Foam pad,https://example.com/parts/N18926456,3.95,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,422,N16577822,"Screw, hex 1/4-20",https://example.com/parts/N16577822,2.61,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,423,N90103928,Mounting bracket,https://example.com/parts/N90103928,48.03,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,425,N75439963,Wiring label,https://example.com/parts/N75439963,9.43,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,426,N33037357,Grommet,https://example.com/parts/N33037357,7.41,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,427,N47743928,Snap rivet,https://example.com/parts/N47743928,12.01,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,428,N55235100,"Nut, hex",https://example.com/parts/N55235100,14.13,in_stock,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NRF6800SS2,Norvik,NV240448-00004,SHELVES & DRAWERS,430,N11669414,"Washer, flat",https://example.com/parts/N11669414,3.90,backorder,,images/Norvik/NRF6800SS2/diagrams/NV240448-00004.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,102,N61967708,Door gasket,https://example.com/parts/N61967708,47.54,discontinued,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,103,N80775483,Door latch,https://example.com/parts/N80775483,142.12,discontinued,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,104,N61634902,Door spring,https://example.com/parts/N61634902,105.54,backorder,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,105,N71892129,Door hinge,https://example.com/parts/N71892129,152.58,discontinued,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,107,N39237720,Inner door panel,https://example.com/parts/N39237720,43.15,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,108,N61636212,Detergent dispenser,https://example.com/parts/N61636212,121.41,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,110,N95122962,Tub,https://example.com/parts/N95122962,32.34,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,111,N41536662,Vent,https://example.com/parts/N41536662,7.94,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,113,N66105130,Spacer,https://example.com/parts/N66105130,9.37,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,114,N55967608,Insulation,https://example.com/parts/N55967608,133.52,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,116,N91740751,"Screw, #8 x 1/2 in",https://example.com/parts/N91740751,8.37,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,117,N99160562,Retaining clip,https://example.com/parts/N99160562,12.22,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,118,N33296342,Wire tie,https://example.com/parts/N33296342,7.66,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,120,N47743928,Snap rivet,https://example.com/parts/N47743928,12.01,backorder,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,121,N16577822,"Screw, hex 1/4-20",https://example.com/parts/N16577822,2.61,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,122,N33037357,Grommet,https://example.com/parts/N33037357,7.41,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,123,N86403803,Ground strap,https://example.com/parts/N86403803,49.89,backorder,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,125,N11669414,"Washer, flat",https://example.com/parts/N11669414,3.90,backorder,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,126,N93771527,Bumper,https://example.com/parts/N93771527,12.22,backorder,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,127,N90103928,Mounting bracket,https://example.com/parts/N90103928,48.03,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,128,N75439963,Wiring label,https://example.com/parts/N75439963,9.43,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,129,N55235100,"Nut, hex",https://example.com/parts/N55235100,14.13,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00001,TUB & DOOR,130,N18926456,Foam pad,https://example.com/parts/N18926456,3.95,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00001.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,201,N17249798,Circulation pump,https://example.com/parts/N17249798,199.93,discontinued,N90489326,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,203,N55233620,Drain pump,https://example.com/parts/N55233620,156.08,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,204,N79236608,Wash motor,https://example.com/parts/N79236608,135.37,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,205,N91596415,Filter assembly,https://example.com/parts/N91596415,32.75,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,206,N30120310,Lower spray arm,https://example.com/parts/N30120310,177.71,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,207,N61247607,Upper spray arm,https://example.com/parts/N61247607,50.93,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,208,N77882359,Heating element,https://example.com/parts/N77882359,12.79,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,210,N34887927,Float switch,https://example.com/parts/N34887927,8.65,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,211,N11669414,"Washer, flat",https://example.com/parts/N11669414,3.90,backorder,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,212,N99160562,Retaining clip,https://example.com/parts/N99160562,12.22,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,213,N18926456,Foam pad,https://example.com/parts/N18926456,3.95,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,215,N55235100,"Nut, hex",https://example.com/parts/N55235100,14.13,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,217,N33037357,Grommet,https://example.com/parts/N33037357,7.41,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,218,N86403803,Ground strap,https://example.com/parts/N86403803,49.89,backorder,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,219,N16577822,"Screw, hex 1/4-20",https://example.com/parts/N16577822,2.61,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,220,N55967608,Insulation,https://example.com/parts/N55967608,133.52,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,222,N47743928,Snap rivet,https://example.com/parts/N47743928,12.01,backorder,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,223,N93771527,Bumper,https://example.com/parts/N93771527,12.22,backorder,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,224,N33296342,Wire tie,https://example.com/parts/N33296342,7.66,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,225,N66105130,Spacer,https://example.com/parts/N66105130,9.37,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,226,N75439963,Wiring label,https://example.com/parts/N75439963,9.43,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,228,N90103928,Mounting bracket,https://example.com/parts/N90103928,48.03,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00002,PUMP & MOTOR,229,N91740751,"Screw, #8 x 1/2 in",https://example.com/parts/N91740751,8.37,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00002.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,301,N43375813,Upper rack,https://example.com/parts/N43375813,82.87,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,302,N37063999,Lower rack,https://example.com/parts/N37063999,172.40,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,303,N26599663,Rack roller,https://example.com/parts/N26599663,21.50,backorder,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,304,N12799467,Rack adjuster,https://example.com/parts/N12799467,160.87,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,305,N46381275,Cutlery basket,https://example.com/parts/N46381275,146.43,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,306,N30551034,Tine row,https://example.com/parts/N30551034,136.73,discontinued,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,307,N55235100,"Nut, hex",https://example.com/parts/N55235100,14.13,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,308,N47743928,Snap rivet,https://example.com/parts/N47743928,12.01,backorder,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,309,N90103928,Mounting bracket,https://example.com/parts/N90103928,48.03,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,310,N91740751,"Screw, #8 x 1/2 in",https://example.com/parts/N91740751,8.37,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,311,N33296342,Wire tie,https://example.com/parts/N33296342,7.66,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,312,N93771527,Bumper,https://example.com/parts/N93771527,12.22,backorder,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,313,N18926456,Foam pad,https://example.com/parts/N18926456,3.95,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,314,N75439963,Wiring label,https://example.com/parts/N75439963,9.43,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,315,N33037357,Grommet,https://example.com/parts/N33037357,7.41,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,316,N86403803,Ground strap,https://example.com/parts/N86403803,49.89,backorder,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,317,N16577822,"Screw, hex 1/4-20",https://example.com/parts/N16577822,2.61,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,318,N11669414,"Washer, flat",https://example.com/parts/N11669414,3.90,backorder,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,320,N99160562,Retaining clip,https://example.com/parts/N99160562,12.22,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,321,N66105130,Spacer,https://example.com/parts/N66105130,9.37,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+NDW3300WH0,Norvik,NV240561-00003,RACKS,322,N55967608,Insulation,https://example.com/parts/N55967608,133.52,in_stock,,images/Norvik/NDW3300WH0/diagrams/NV240561-00003.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,1,CD18-41784E,Top panel,https://example.com/parts/CD18-41784E,36.90,backorder,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,1-1,CD66-52213F,Lid,https://example.com/parts/CD66-52213F,168.02,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,1-2,CD77-35358A,Lid hinge,https://example.com/parts/CD77-35358A,80.89,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,1-3,CD84-88469B,Lid switch,https://example.com/parts/CD84-88469B,85.74,discontinued,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,2,CD93-35061G,Cabinet,https://example.com/parts/CD93-35061G,24.08,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,3,CD30-40436C,Front panel,https://example.com/parts/CD30-40436C,90.42,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,4,CD97-37172J,Rear panel,https://example.com/parts/CD97-37172J,85.38,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,4-1,CD40-95064E,Leveling leg,https://example.com/parts/CD40-95064E,14.69,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,4-2,CD11-38793B,Hinge pin,https://example.com/parts/CD11-38793B,11.17,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,4-3,CD36-98719H,Panel clip,https://example.com/parts/CD36-98719H,47.82,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,5,CD83-51451B,"Nut, hex",https://example.com/parts/CD83-51451B,14.85,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,6,CD31-39148C,"Screw, #8 x 1/2 in",https://example.com/parts/CD31-39148C,15.46,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,6-1,CD60-86976A,Foam pad,https://example.com/parts/CD60-86976A,15.36,discontinued,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,6-2,CD75-10827E,Mounting bracket,https://example.com/parts/CD75-10827E,69.49,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,7,CD43-87428B,Snap rivet,https://example.com/parts/CD43-87428B,6.07,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,8,CD36-77925E,Wiring label,https://example.com/parts/CD36-77925E,12.70,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,9,CD77-91052E,Bumper,https://example.com/parts/CD77-91052E,14.13,backorder,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,10,CD69-85109C,Ground strap,https://example.com/parts/CD69-85109C,18.88,backorder,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,11,CD97-57696F,"Screw, hex 1/4-20",https://example.com/parts/CD97-57696F,4.10,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,12,CD21-85206F,Retaining clip,https://example.com/parts/CD21-85206F,6.64,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,13,CD14-65136G,"Washer, flat",https://example.com/parts/CD14-65136G,2.55,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,14,CD88-33269A,Grommet,https://example.com/parts/CD88-33269A,15.38,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,15,CD94-52784H,Spacer,https://example.com/parts/CD94-52784H,6.61,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00001,CABINET & TOP PANEL,16,CD82-52216D,Wire tie,https://example.com/parts/CD82-52216D,5.53,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00001.png
+CWF219ANB/XAA,Calden,CD310143-00002,TUB & MOTOR,1,CD34-49352A,Outer tub,https://example.com/parts/CD34-49352A,29.83,discontinued,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00002.png
+CWF219ANB/XAA,Calden,CD310143-00002,TUB & MOTOR,2,CD64-22963D,Inner basket,https://example.com/parts/CD64-22963D,51.13,discontinued,CD14-39064J,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00002.png
+CWF219ANB/XAA,Calden,CD310143-00002,TUB & MOTOR,3,CD91-27622K,Drive motor,https://example.com/parts/CD91-27622K,242.24,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00002.png
+CWF219ANB/XAA,Calden,CD310143-00002,TUB & MOTOR,3-1,CD10-39570J,Motor mount,https://example.com/parts/CD10-39570J,248.71,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00002.png
+CWF219ANB/XAA,Calden,CD310143-00002,TUB & MOTOR,3-2,CD53-64357K,Shock absorber,https://example.com/parts/CD53-64357K,6.57,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00002.png
+CWF219ANB/XAA,Calden,CD310143-00002,TUB & MOTOR,4,CD46-50882D,Suspension rod,https://example.com/parts/CD46-50882D,14.64,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00002.png
+CWF219ANB/XAA,Calden,CD310143-00002,TUB & MOTOR,5,CD84-57250F,Tub seal,https://example.com/parts/CD84-57250F,10.78,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00002.png
+CWF219ANB/XAA,Calden,CD310143-00002,TUB & MOTOR,6,CD93-84864F,Tub bearing,https://example.com/parts/CD93-84864F,42.22,discontinued,CD20-27292H,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00002.png
+CWF219ANB/XAA,Calden,CD310143-00002,TUB & MOTOR,7,CD89-11843A,Drive pulley,https://example.com/parts/CD89-11843A,42.01,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00002.png
+CWF219ANB/XAA,Calden,CD310143-00002,TUB & MOTOR,8,CD44-47695F,Drive belt,https://example.com/parts/CD44-47695F,9.77,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00002.png
+CWF219ANB/XAA,Calden,CD310143-00002,TUB & MOTOR,9,CD44-49664K,Basket nut,https://example.com/parts/CD44-49664K,104.88,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00002.png
+CWF219ANB/XAA,Calden,CD310143-00002,TUB & MOTOR,10,CD77-91052E,Bumper,https://example.com/parts/CD77-91052E,14.13,backorder,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00002.png
+CWF219ANB/XAA,Calden,CD310143-00003,CONTROLS,1,CD25-79692D,Main control board,https://example.com/parts/CD25-79692D,226.27,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00003.png
+CWF219ANB/XAA,Calden,CD310143-00003,CONTROLS,2,CD58-21820K,User interface board,https://example.com/parts/CD58-21820K,264.40,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00003.png
+CWF219ANB/XAA,Calden,CD310143-00003,CONTROLS,3,CD22-65651G,Cycle selector knob,https://example.com/parts/CD22-65651G,19.19,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00003.png
+CWF219ANB/XAA,Calden,CD310143-00003,CONTROLS,4,CD50-20000B,Temperature knob,https://example.com/parts/CD50-20000B,25.43,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00003.png
+CWF219ANB/XAA,Calden,CD310143-00003,CONTROLS,5,CD42-77046G,Console,https://example.com/parts/CD42-77046G,59.36,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00003.png
+CWF219ANB/XAA,Calden,CD310143-00003,CONTROLS,6,CD39-27734G,Pressure switch,https://example.com/parts/CD39-27734G,12.39,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00003.png
+CWF219ANB/XAA,Calden,CD310143-00003,CONTROLS,6-1,CD60-60564F,Wire harness,https://example.com/parts/CD60-60564F,38.40,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00003.png
+CWF219ANB/XAA,Calden,CD310143-00003,CONTROLS,6-2,CD92-39279B,Button set,https://example.com/parts/CD92-39279B,5.17,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00003.png
+CWF219ANB/XAA,Calden,CD310143-00003,CONTROLS,7,CD69-85109C,Ground strap,https://example.com/parts/CD69-85109C,18.88,backorder,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00003.png
+CWF219ANB/XAA,Calden,CD310143-00003,CONTROLS,8,CD36-77925E,Wiring label,https://example.com/parts/CD36-77925E,12.70,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00003.png
+CWF219ANB/XAA,Calden,CD310143-00003,CONTROLS,9,CD83-51451B,"Nut, hex",https://example.com/parts/CD83-51451B,14.85,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00003.png
+CWF219ANB/XAA,Calden,CD310143-00003,CONTROLS,10,CD21-85206F,Retaining clip,https://example.com/parts/CD21-85206F,6.64,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00003.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,1,CD79-31871A,Drain pump,https://example.com/parts/CD79-31871A,71.37,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,2,CD29-56804D,Water inlet valve,https://example.com/parts/CD29-56804D,90.47,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,3,CD24-55548E,Inlet hose,https://example.com/parts/CD24-55548E,38.74,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,4,CD34-65800C,Hose clamp,https://example.com/parts/CD34-65800C,49.11,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,5,CD51-55256D,Pump filter,https://example.com/parts/CD51-55256D,120.48,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,6,CD58-69894A,Drain hose,https://example.com/parts/CD58-69894A,34.90,backorder,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,7,CD19-54261D,Fill hose,https://example.com/parts/CD19-54261D,53.75,discontinued,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,8,CD22-28150H,Hose coupling,https://example.com/parts/CD22-28150H,41.59,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,9,CD83-51451B,"Nut, hex",https://example.com/parts/CD83-51451B,14.85,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,10,CD88-33269A,Grommet,https://example.com/parts/CD88-33269A,15.38,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,11,CD36-77925E,Wiring label,https://example.com/parts/CD36-77925E,12.70,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,12,CD21-85206F,Retaining clip,https://example.com/parts/CD21-85206F,6.64,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,13,CD35-14520A,Insulation,https://example.com/parts/CD35-14520A,104.61,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,14,CD43-87428B,Snap rivet,https://example.com/parts/CD43-87428B,6.07,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,15,CD60-86976A,Foam pad,https://example.com/parts/CD60-86976A,15.36,discontinued,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,16,CD97-57696F,"Screw, hex 1/4-20",https://example.com/parts/CD97-57696F,4.10,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,17,CD82-52216D,Wire tie,https://example.com/parts/CD82-52216D,5.53,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,17-1,CD14-65136G,"Washer, flat",https://example.com/parts/CD14-65136G,2.55,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,17-2,CD69-85109C,Ground strap,https://example.com/parts/CD69-85109C,18.88,backorder,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,17-3,CD75-10827E,Mounting bracket,https://example.com/parts/CD75-10827E,69.49,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,18,CD31-39148C,"Screw, #8 x 1/2 in",https://example.com/parts/CD31-39148C,15.46,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,19,CD94-52784H,Spacer,https://example.com/parts/CD94-52784H,6.61,in_stock,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CWF219ANB/XAA,Calden,CD310143-00004,DRAIN PUMP & HOSES,20,CD77-91052E,Bumper,https://example.com/parts/CD77-91052E,14.13,backorder,,images/Calden/CWF219ANB-XAA/diagrams/CD310143-00004.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,1,CD92-11861G,Top panel,https://example.com/parts/CD92-11861G,148.09,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,2,CD13-55773F,Front panel,https://example.com/parts/CD13-55773F,54.55,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,3,CD69-59898D,Door,https://example.com/parts/CD69-59898D,74.34,discontinued,CD81-58879K,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,4,CD64-39180G,Door switch,https://example.com/parts/CD64-39180G,181.66,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,5,CD71-27581G,Door hinge,https://example.com/parts/CD71-27581G,107.03,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,6,CD78-98101G,Door catch,https://example.com/parts/CD78-98101G,121.18,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,7,CD75-77694J,Lint screen,https://example.com/parts/CD75-77694J,115.41,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,8,CD65-30731F,Lint screen housing,https://example.com/parts/CD65-30731F,55.90,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,9,CD92-93527D,Leveling leg,https://example.com/parts/CD92-93527D,12.91,discontinued,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,10,CD60-86976A,Foam pad,https://example.com/parts/CD60-86976A,15.36,discontinued,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,11,CD31-39148C,"Screw, #8 x 1/2 in",https://example.com/parts/CD31-39148C,15.46,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,12,CD94-52784H,Spacer,https://example.com/parts/CD94-52784H,6.61,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,13,CD83-51451B,"Nut, hex",https://example.com/parts/CD83-51451B,14.85,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,14,CD36-77925E,Wiring label,https://example.com/parts/CD36-77925E,12.70,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,15,CD14-65136G,"Washer, flat",https://example.com/parts/CD14-65136G,2.55,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,16,CD77-91052E,Bumper,https://example.com/parts/CD77-91052E,14.13,backorder,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,17,CD97-57696F,"Screw, hex 1/4-20",https://example.com/parts/CD97-57696F,4.10,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,18,CD75-10827E,Mounting bracket,https://example.com/parts/CD75-10827E,69.49,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,19,CD35-14520A,Insulation,https://example.com/parts/CD35-14520A,104.61,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,20,CD88-33269A,Grommet,https://example.com/parts/CD88-33269A,15.38,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,21,CD43-87428B,Snap rivet,https://example.com/parts/CD43-87428B,6.07,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00001,CABINET,22,CD21-85206F,Retaining clip,https://example.com/parts/CD21-85206F,6.64,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00001.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,1,CD25-17070G,Drum,https://example.com/parts/CD25-17070G,91.22,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,2,CD65-42757E,Drive belt,https://example.com/parts/CD65-42757E,38.33,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,3,CD37-25824A,Idler pulley,https://example.com/parts/CD37-25824A,24.37,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,4,CD84-88791C,Drum roller,https://example.com/parts/CD84-88791C,24.49,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,5,CD61-59076J,Drum glide,https://example.com/parts/CD61-59076J,23.35,discontinued,CD53-28582J,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,6,CD49-99785E,Rear drum seal,https://example.com/parts/CD49-99785E,18.09,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,6-1,CD92-84565C,Front drum seal,https://example.com/parts/CD92-84565C,9.72,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,6-2,CD49-50090G,Blower wheel,https://example.com/parts/CD49-50090G,42.93,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,7,CD83-87863A,Drive motor,https://example.com/parts/CD83-87863A,258.12,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,8,CD14-65136G,"Washer, flat",https://example.com/parts/CD14-65136G,2.55,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,9,CD69-85109C,Ground strap,https://example.com/parts/CD69-85109C,18.88,backorder,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,10,CD75-10827E,Mounting bracket,https://example.com/parts/CD75-10827E,69.49,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,11,CD82-52216D,Wire tie,https://example.com/parts/CD82-52216D,5.53,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,12,CD31-39148C,"Screw, #8 x 1/2 in",https://example.com/parts/CD31-39148C,15.46,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,13,CD83-51451B,"Nut, hex",https://example.com/parts/CD83-51451B,14.85,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,13-1,CD77-91052E,Bumper,https://example.com/parts/CD77-91052E,14.13,backorder,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,13-2,CD36-77925E,Wiring label,https://example.com/parts/CD36-77925E,12.70,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,14,CD60-86976A,Foam pad,https://example.com/parts/CD60-86976A,15.36,discontinued,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,15,CD43-87428B,Snap rivet,https://example.com/parts/CD43-87428B,6.07,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,15-1,CD35-14520A,Insulation,https://example.com/parts/CD35-14520A,104.61,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,15-2,CD88-33269A,Grommet,https://example.com/parts/CD88-33269A,15.38,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,15-3,CD97-57696F,"Screw, hex 1/4-20",https://example.com/parts/CD97-57696F,4.10,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,16,CD94-52784H,Spacer,https://example.com/parts/CD94-52784H,6.61,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00002,DRUM & BELT,17,CD21-85206F,Retaining clip,https://example.com/parts/CD21-85206F,6.64,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00002.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,1,CD82-21092F,Heating element,https://example.com/parts/CD82-21092F,26.77,backorder,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,2,CD94-72830D,Thermal fuse,https://example.com/parts/CD94-72830D,32.86,discontinued,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,2-1,CD85-31121H,High-limit thermostat,https://example.com/parts/CD85-31121H,43.32,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,2-2,CD69-49065G,Cycling thermostat,https://example.com/parts/CD69-49065G,43.10,backorder,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,3,CD76-70958J,Thermistor,https://example.com/parts/CD76-70958J,36.77,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,3-1,CD49-53572F,Heater housing,https://example.com/parts/CD49-53572F,35.30,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,3-2,CD71-87063G,Terminal block,https://example.com/parts/CD71-87063G,3.48,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,4,CD75-10827E,Mounting bracket,https://example.com/parts/CD75-10827E,69.49,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,5,CD36-77925E,Wiring label,https://example.com/parts/CD36-77925E,12.70,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,6,CD77-91052E,Bumper,https://example.com/parts/CD77-91052E,14.13,backorder,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,7,CD69-85109C,Ground strap,https://example.com/parts/CD69-85109C,18.88,backorder,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,8,CD31-39148C,"Screw, #8 x 1/2 in",https://example.com/parts/CD31-39148C,15.46,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,9,CD83-51451B,"Nut, hex",https://example.com/parts/CD83-51451B,14.85,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,9-1,CD21-85206F,Retaining clip,https://example.com/parts/CD21-85206F,6.64,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,9-2,CD35-14520A,Insulation,https://example.com/parts/CD35-14520A,104.61,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,10,CD82-52216D,Wire tie,https://example.com/parts/CD82-52216D,5.53,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,11,CD60-86976A,Foam pad,https://example.com/parts/CD60-86976A,15.36,discontinued,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,12,CD43-87428B,Snap rivet,https://example.com/parts/CD43-87428B,6.07,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,13,CD88-33269A,Grommet,https://example.com/parts/CD88-33269A,15.38,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000W,Calden,CD310246-00003,HEATER & THERMOSTATS,14,CD94-52784H,Spacer,https://example.com/parts/CD94-52784H,6.61,in_stock,,images/Calden/CDV40K3000W/diagrams/CD310246-00003.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,1,CD92-11861G,Top panel,https://example.com/parts/CD92-11861G,148.09,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,2,CD13-55773F,Front panel,https://example.com/parts/CD13-55773F,54.55,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,3,CD69-59898D,Door,https://example.com/parts/CD69-59898D,74.34,discontinued,CD81-58879K,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,4,CD64-39180G,Door switch,https://example.com/parts/CD64-39180G,181.66,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,5,CD40-94351A,Door hinge,https://example.com/parts/CD40-94351A,165.93,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,6,CD78-98101G,Door catch,https://example.com/parts/CD78-98101G,121.18,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,7,CD75-77694J,Lint screen,https://example.com/parts/CD75-77694J,115.41,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,8,CD65-30731F,Lint screen housing,https://example.com/parts/CD65-30731F,55.90,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,9,CD92-93527D,Leveling leg,https://example.com/parts/CD92-93527D,12.91,discontinued,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,10,CD43-87428B,Snap rivet,https://example.com/parts/CD43-87428B,6.07,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,11,CD83-51451B,"Nut, hex",https://example.com/parts/CD83-51451B,14.85,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,12,CD94-52784H,Spacer,https://example.com/parts/CD94-52784H,6.61,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,13,CD69-85109C,Ground strap,https://example.com/parts/CD69-85109C,18.88,backorder,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,13-1,CD14-65136G,"Washer, flat",https://example.com/parts/CD14-65136G,2.55,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,13-2,CD75-10827E,Mounting bracket,https://example.com/parts/CD75-10827E,69.49,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,14,CD31-39148C,"Screw, #8 x 1/2 in",https://example.com/parts/CD31-39148C,15.46,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,15,CD60-86976A,Foam pad,https://example.com/parts/CD60-86976A,15.36,discontinued,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,16,CD88-33269A,Grommet,https://example.com/parts/CD88-33269A,15.38,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,17,CD97-57696F,"Screw, hex 1/4-20",https://example.com/parts/CD97-57696F,4.10,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,18,CD35-14520A,Insulation,https://example.com/parts/CD35-14520A,104.61,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,19,CD77-91052E,Bumper,https://example.com/parts/CD77-91052E,14.13,backorder,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,19-1,CD36-77925E,Wiring label,https://example.com/parts/CD36-77925E,12.70,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,19-2,CD82-52216D,Wire tie,https://example.com/parts/CD82-52216D,5.53,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00001,CABINET,20,CD21-85206F,Retaining clip,https://example.com/parts/CD21-85206F,6.64,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00001.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,1,CD25-17070G,Drum,https://example.com/parts/CD25-17070G,91.22,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,2,CD65-42757E,Drive belt,https://example.com/parts/CD65-42757E,38.33,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,3,CD37-25824A,Idler pulley,https://example.com/parts/CD37-25824A,24.37,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,4,CD84-88791C,Drum roller,https://example.com/parts/CD84-88791C,24.49,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,5,CD35-30324J,Drum glide,https://example.com/parts/CD35-30324J,46.25,discontinued,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,6,CD88-19994J,Rear drum seal,https://example.com/parts/CD88-19994J,24.09,discontinued,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,7,CD76-77714K,Front drum seal,https://example.com/parts/CD76-77714K,23.51,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,8,CD49-50090G,Blower wheel,https://example.com/parts/CD49-50090G,42.93,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,9,CD83-87863A,Drive motor,https://example.com/parts/CD83-87863A,258.12,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,10,CD83-51451B,"Nut, hex",https://example.com/parts/CD83-51451B,14.85,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,11,CD31-39148C,"Screw, #8 x 1/2 in",https://example.com/parts/CD31-39148C,15.46,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,12,CD69-85109C,Ground strap,https://example.com/parts/CD69-85109C,18.88,backorder,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,13,CD82-52216D,Wire tie,https://example.com/parts/CD82-52216D,5.53,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,14,CD77-91052E,Bumper,https://example.com/parts/CD77-91052E,14.13,backorder,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,15,CD88-33269A,Grommet,https://example.com/parts/CD88-33269A,15.38,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,16,CD94-52784H,Spacer,https://example.com/parts/CD94-52784H,6.61,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,17,CD60-86976A,Foam pad,https://example.com/parts/CD60-86976A,15.36,discontinued,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,18,CD97-57696F,"Screw, hex 1/4-20",https://example.com/parts/CD97-57696F,4.10,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,19,CD36-77925E,Wiring label,https://example.com/parts/CD36-77925E,12.70,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,20,CD14-65136G,"Washer, flat",https://example.com/parts/CD14-65136G,2.55,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,21,CD75-10827E,Mounting bracket,https://example.com/parts/CD75-10827E,69.49,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,22,CD43-87428B,Snap rivet,https://example.com/parts/CD43-87428B,6.07,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,23,CD21-85206F,Retaining clip,https://example.com/parts/CD21-85206F,6.64,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00002,DRUM & BELT,24,CD35-14520A,Insulation,https://example.com/parts/CD35-14520A,104.61,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00002.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,1,CD82-21092F,Heating element,https://example.com/parts/CD82-21092F,26.77,backorder,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,2,CD94-72830D,Thermal fuse,https://example.com/parts/CD94-72830D,32.86,discontinued,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,3,CD85-31121H,High-limit thermostat,https://example.com/parts/CD85-31121H,43.32,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,4,CD69-49065G,Cycling thermostat,https://example.com/parts/CD69-49065G,43.10,backorder,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,5,CD76-70958J,Thermistor,https://example.com/parts/CD76-70958J,36.77,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,6,CD49-53572F,Heater housing,https://example.com/parts/CD49-53572F,35.30,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,7,CD71-87063G,Terminal block,https://example.com/parts/CD71-87063G,3.48,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,8,CD88-33269A,Grommet,https://example.com/parts/CD88-33269A,15.38,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,9,CD31-39148C,"Screw, #8 x 1/2 in",https://example.com/parts/CD31-39148C,15.46,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,10,CD94-52784H,Spacer,https://example.com/parts/CD94-52784H,6.61,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,11,CD35-14520A,Insulation,https://example.com/parts/CD35-14520A,104.61,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,12,CD36-77925E,Wiring label,https://example.com/parts/CD36-77925E,12.70,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,13,CD75-10827E,Mounting bracket,https://example.com/parts/CD75-10827E,69.49,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,14,CD69-85109C,Ground strap,https://example.com/parts/CD69-85109C,18.88,backorder,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,15,CD97-57696F,"Screw, hex 1/4-20",https://example.com/parts/CD97-57696F,4.10,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,16,CD82-52216D,Wire tie,https://example.com/parts/CD82-52216D,5.53,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,17,CD21-85206F,Retaining clip,https://example.com/parts/CD21-85206F,6.64,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,18,CD60-86976A,Foam pad,https://example.com/parts/CD60-86976A,15.36,discontinued,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,19,CD83-51451B,"Nut, hex",https://example.com/parts/CD83-51451B,14.85,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,20,CD77-91052E,Bumper,https://example.com/parts/CD77-91052E,14.13,backorder,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,21,CD14-65136G,"Washer, flat",https://example.com/parts/CD14-65136G,2.55,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CDV40K3000V,Calden,CD310363-00003,HEATER & THERMOSTATS,22,CD43-87428B,Snap rivet,https://example.com/parts/CD43-87428B,6.07,in_stock,,images/Calden/CDV40K3000V/diagrams/CD310363-00003.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,1,CD73-95031A,Leveling roller,https://example.com/parts/CD73-95031A,22.45,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,2,CD73-65050C,Toe grille,https://example.com/parts/CD73-65050C,96.02,discontinued,CD85-71445G,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,3,CD53-33880E,Condenser coil,https://example.com/parts/CD53-33880E,9.54,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,4,CD72-61477B,Condenser fan motor,https://example.com/parts/CD72-61477B,134.06,discontinued,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,5,CD43-29307C,Compressor,https://example.com/parts/CD43-29307C,95.29,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,6,CD81-89900K,Start relay,https://example.com/parts/CD81-89900K,11.20,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,6-1,CD34-98273K,Drain pan,https://example.com/parts/CD34-98273K,125.71,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,6-2,CD42-65369A,Top hinge,https://example.com/parts/CD42-65369A,8.06,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,7,CD51-91276E,Bottom hinge,https://example.com/parts/CD51-91276E,10.08,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,7-1,CD83-51451B,"Nut, hex",https://example.com/parts/CD83-51451B,14.85,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,7-2,CD88-33269A,Grommet,https://example.com/parts/CD88-33269A,15.38,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,7-3,CD82-52216D,Wire tie,https://example.com/parts/CD82-52216D,5.53,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,8,CD35-14520A,Insulation,https://example.com/parts/CD35-14520A,104.61,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,9,CD31-39148C,"Screw, #8 x 1/2 in",https://example.com/parts/CD31-39148C,15.46,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,10,CD36-77925E,Wiring label,https://example.com/parts/CD36-77925E,12.70,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,11,CD75-10827E,Mounting bracket,https://example.com/parts/CD75-10827E,69.49,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,12,CD60-86976A,Foam pad,https://example.com/parts/CD60-86976A,15.36,discontinued,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,13,CD94-52784H,Spacer,https://example.com/parts/CD94-52784H,6.61,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,14,CD21-85206F,Retaining clip,https://example.com/parts/CD21-85206F,6.64,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,15,CD97-57696F,"Screw, hex 1/4-20",https://example.com/parts/CD97-57696F,4.10,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,16,CD14-65136G,"Washer, flat",https://example.com/parts/CD14-65136G,2.55,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,17,CD69-85109C,Ground strap,https://example.com/parts/CD69-85109C,18.88,backorder,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00001,CABINET,18,CD77-91052E,Bumper,https://example.com/parts/CD77-91052E,14.13,backorder,,images/Calden/CRF28T5001SR/diagrams/CD310434-00001.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,1,CD11-92492G,Fresh food door gasket,https://example.com/parts/CD11-92492G,23.70,backorder,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,1-1,CD59-49651J,Freezer door gasket,https://example.com/parts/CD59-49651J,13.76,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,1-2,CD91-89239B,Door bin,https://example.com/parts/CD91-89239B,146.72,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,1-3,CD55-24175D,Door handle,https://example.com/parts/CD55-24175D,168.10,discontinued,CD38-57818F,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,2,CD40-56916J,Door shelf,https://example.com/parts/CD40-56916J,72.02,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,2-1,CD96-67987A,Door stop,https://example.com/parts/CD96-67987A,55.00,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,2-2,CD13-77326K,Hinge cover,https://example.com/parts/CD13-77326K,161.77,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,3,CD69-85109C,Ground strap,https://example.com/parts/CD69-85109C,18.88,backorder,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,4,CD88-33269A,Grommet,https://example.com/parts/CD88-33269A,15.38,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,4-1,CD21-85206F,Retaining clip,https://example.com/parts/CD21-85206F,6.64,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,4-2,CD14-65136G,"Washer, flat",https://example.com/parts/CD14-65136G,2.55,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,4-3,CD75-10827E,Mounting bracket,https://example.com/parts/CD75-10827E,69.49,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,5,CD60-86976A,Foam pad,https://example.com/parts/CD60-86976A,15.36,discontinued,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,6,CD83-51451B,"Nut, hex",https://example.com/parts/CD83-51451B,14.85,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,7,CD94-52784H,Spacer,https://example.com/parts/CD94-52784H,6.61,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,8,CD97-57696F,"Screw, hex 1/4-20",https://example.com/parts/CD97-57696F,4.10,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,9,CD31-39148C,"Screw, #8 x 1/2 in",https://example.com/parts/CD31-39148C,15.46,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,9-1,CD43-87428B,Snap rivet,https://example.com/parts/CD43-87428B,6.07,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,9-2,CD35-14520A,Insulation,https://example.com/parts/CD35-14520A,104.61,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,9-3,CD82-52216D,Wire tie,https://example.com/parts/CD82-52216D,5.53,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,10,CD77-91052E,Bumper,https://example.com/parts/CD77-91052E,14.13,backorder,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00002,DOORS,11,CD36-77925E,Wiring label,https://example.com/parts/CD36-77925E,12.70,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00002.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,1,CD57-32990E,Ice maker assembly,https://example.com/parts/CD57-32990E,188.89,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,2,CD29-31835J,Water inlet valve,https://example.com/parts/CD29-31835J,205.89,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,3,CD19-55638H,Fill tube,https://example.com/parts/CD19-55638H,24.48,discontinued,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,3-1,CD36-65335D,Ice bucket,https://example.com/parts/CD36-65335D,71.73,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,3-2,CD28-93120F,Auger motor,https://example.com/parts/CD28-93120F,127.86,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,3-3,CD57-13570E,Water filter,https://example.com/parts/CD57-13570E,46.30,discontinued,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,4,CD42-64059G,Filter housing,https://example.com/parts/CD42-64059G,18.81,backorder,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,5,CD88-33269A,Grommet,https://example.com/parts/CD88-33269A,15.38,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,6,CD21-85206F,Retaining clip,https://example.com/parts/CD21-85206F,6.64,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,7,CD82-52216D,Wire tie,https://example.com/parts/CD82-52216D,5.53,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,8,CD14-65136G,"Washer, flat",https://example.com/parts/CD14-65136G,2.55,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,9,CD43-87428B,Snap rivet,https://example.com/parts/CD43-87428B,6.07,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,10,CD75-10827E,Mounting bracket,https://example.com/parts/CD75-10827E,69.49,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,11,CD60-86976A,Foam pad,https://example.com/parts/CD60-86976A,15.36,discontinued,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,12,CD77-91052E,Bumper,https://example.com/parts/CD77-91052E,14.13,backorder,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,13,CD31-39148C,"Screw, #8 x 1/2 in",https://example.com/parts/CD31-39148C,15.46,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,14,CD94-52784H,Spacer,https://example.com/parts/CD94-52784H,6.61,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,15,CD83-51451B,"Nut, hex",https://example.com/parts/CD83-51451B,14.85,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,16,CD36-77925E,Wiring label,https://example.com/parts/CD36-77925E,12.70,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,17,CD97-57696F,"Screw, hex 1/4-20",https://example.com/parts/CD97-57696F,4.10,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,18,CD35-14520A,Insulation,https://example.com/parts/CD35-14520A,104.61,in_stock,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CRF28T5001SR,Calden,CD310434-00003,ICE MAKER,19,CD69-85109C,Ground strap,https://example.com/parts/CD69-85109C,18.88,backorder,,images/Calden/CRF28T5001SR/diagrams/CD310434-00003.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,1,CD23-10681A,Glass cooktop,https://example.com/parts/CD23-10681A,164.98,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,2,CD10-37801K,Surface element 6 in,https://example.com/parts/CD10-37801K,42.90,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,3,CD89-22313K,Surface element 8 in,https://example.com/parts/CD89-22313K,14.34,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,4,CD45-87427A,Infinite switch,https://example.com/parts/CD45-87427A,1.60,discontinued,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,5,CD79-31090E,Element terminal block,https://example.com/parts/CD79-31090E,42.22,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,6,CD62-29245E,Hot-surface light,https://example.com/parts/CD62-29245E,41.91,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,7,CD35-14520A,Insulation,https://example.com/parts/CD35-14520A,104.61,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,8,CD43-87428B,Snap rivet,https://example.com/parts/CD43-87428B,6.07,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,9,CD94-52784H,Spacer,https://example.com/parts/CD94-52784H,6.61,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,10,CD36-77925E,Wiring label,https://example.com/parts/CD36-77925E,12.70,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,10-1,CD83-51451B,"Nut, hex",https://example.com/parts/CD83-51451B,14.85,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,10-2,CD69-85109C,Ground strap,https://example.com/parts/CD69-85109C,18.88,backorder,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,10-3,CD97-57696F,"Screw, hex 1/4-20",https://example.com/parts/CD97-57696F,4.10,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,11,CD21-85206F,Retaining clip,https://example.com/parts/CD21-85206F,6.64,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,12,CD31-39148C,"Screw, #8 x 1/2 in",https://example.com/parts/CD31-39148C,15.46,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,13,CD77-91052E,Bumper,https://example.com/parts/CD77-91052E,14.13,backorder,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00001,COOKTOP,14,CD60-86976A,Foam pad,https://example.com/parts/CD60-86976A,15.36,discontinued,,images/Calden/CNE63A6511SS/diagrams/CD310591-00001.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,1,CD51-69028C,Bake element,https://example.com/parts/CD51-69028C,15.76,backorder,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,2,CD57-78526H,Broil element,https://example.com/parts/CD57-78526H,36.59,backorder,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,3,CD78-65119G,Oven sensor,https://example.com/parts/CD78-65119G,25.83,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,4,CD84-62648K,Oven rack,https://example.com/parts/CD84-62648K,101.43,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,5,CD56-92152C,Oven light socket,https://example.com/parts/CD56-92152C,43.57,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,6,CD55-56385E,Light lens,https://example.com/parts/CD55-56385E,46.51,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,7,CD35-11315E,Cavity insulation,https://example.com/parts/CD35-11315E,169.13,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,8,CD36-77925E,Wiring label,https://example.com/parts/CD36-77925E,12.70,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,9,CD35-14520A,Insulation,https://example.com/parts/CD35-14520A,104.61,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,10,CD82-52216D,Wire tie,https://example.com/parts/CD82-52216D,5.53,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,11,CD77-91052E,Bumper,https://example.com/parts/CD77-91052E,14.13,backorder,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,12,CD69-85109C,Ground strap,https://example.com/parts/CD69-85109C,18.88,backorder,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,13,CD31-39148C,"Screw, #8 x 1/2 in",https://example.com/parts/CD31-39148C,15.46,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,14,CD43-87428B,Snap rivet,https://example.com/parts/CD43-87428B,6.07,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,15,CD88-33269A,Grommet,https://example.com/parts/CD88-33269A,15.38,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,16,CD75-10827E,Mounting bracket,https://example.com/parts/CD75-10827E,69.49,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,16-1,CD14-65136G,"Washer, flat",https://example.com/parts/CD14-65136G,2.55,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,16-2,CD21-85206F,Retaining clip,https://example.com/parts/CD21-85206F,6.64,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,16-3,CD97-57696F,"Screw, hex 1/4-20",https://example.com/parts/CD97-57696F,4.10,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,17,CD83-51451B,"Nut, hex",https://example.com/parts/CD83-51451B,14.85,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,18,CD60-86976A,Foam pad,https://example.com/parts/CD60-86976A,15.36,discontinued,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00002,OVEN CAVITY,19,CD94-52784H,Spacer,https://example.com/parts/CD94-52784H,6.61,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00002.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,1,CD80-27276J,Main control board,https://example.com/parts/CD80-27276J,208.01,discontinued,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,1-1,CD23-26352F,Surface knob,https://example.com/parts/CD23-26352F,10.97,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,1-2,CD88-34126C,Touchpad,https://example.com/parts/CD88-34126C,143.72,discontinued,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,1-3,CD22-51941A,Clock overlay,https://example.com/parts/CD22-51941A,151.51,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,2,CD19-87553A,Wire harness,https://example.com/parts/CD19-87553A,12.89,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,3,CD82-52216D,Wire tie,https://example.com/parts/CD82-52216D,5.53,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,4,CD35-14520A,Insulation,https://example.com/parts/CD35-14520A,104.61,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,5,CD31-39148C,"Screw, #8 x 1/2 in",https://example.com/parts/CD31-39148C,15.46,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,6,CD69-85109C,Ground strap,https://example.com/parts/CD69-85109C,18.88,backorder,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,7,CD83-51451B,"Nut, hex",https://example.com/parts/CD83-51451B,14.85,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,8,CD75-10827E,Mounting bracket,https://example.com/parts/CD75-10827E,69.49,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,9,CD97-57696F,"Screw, hex 1/4-20",https://example.com/parts/CD97-57696F,4.10,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,10,CD88-33269A,Grommet,https://example.com/parts/CD88-33269A,15.38,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,11,CD21-85206F,Retaining clip,https://example.com/parts/CD21-85206F,6.64,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,12,CD14-65136G,"Washer, flat",https://example.com/parts/CD14-65136G,2.55,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,13,CD77-91052E,Bumper,https://example.com/parts/CD77-91052E,14.13,backorder,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png
+CNE63A6511SS,Calden,CD310591-00003,CONTROLS,14,CD94-52784H,Spacer,https://example.com/parts/CD94-52784H,6.61,in_stock,,images/Calden/CNE63A6511SS/diagrams/CD310591-00003.png

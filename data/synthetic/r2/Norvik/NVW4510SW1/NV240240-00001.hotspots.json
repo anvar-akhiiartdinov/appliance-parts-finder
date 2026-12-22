@@ -1,0 +1,93 @@
+[
+ {
+  "number": "113",
+  "x_pct": 36.6,
+  "y_pct": 12.288,
+  "box_conf": 1.0,
+  "ocr_conf": 1.0
+ },
+ {
+  "number": "115",
+  "x_pct": 54.625,
+  "y_pct": 18.288,
+  "box_conf": 1.0,
+  "ocr_conf": 1.0
+ },
+ {
+  "number": "101",
+  "x_pct": 55.5,
+  "y_pct": 24.019,
+  "box_conf": 1.0,
+  "ocr_conf": 0.9999
+ },
+ {
+  "number": "115",
+  "x_pct": 90.3,
+  "y_pct": 25.731,
+  "box_conf": 1.0,
+  "ocr_conf": 1.0
+ },
+ {
+  "number": "103",
+  "x_pct": 34.775,
+  "y_pct": 29.115,
+  "box_conf": 1.0,
+  "ocr_conf": 1.0
+ },
+ {
+  "number": "105",
+  "x_pct": 42.7,
+  "y_pct": 37.981,
+  "box_conf": 1.0,
+  "ocr_conf": 1.0
+ },
+ {
+  "number": "110",
+  "x_pct": 84.0,
+  "y_pct": 40.385,
+  "box_conf": 1.0,
+  "ocr_conf": 1.0
+ },
+ {
+  "number": "107",
+  "x_pct": 65.125,
+  "y_pct": 45.173,
+  "box_conf": 1.0,
+  "ocr_conf": 1.0
+ },
+ {
+  "number": "111",
+  "x_pct": 36.2,
+  "y_pct": 49.096,
+  "box_conf": 1.0,
+  "ocr_conf": 1.0
+ },
+ {
+  "number": "102",
+  "x_pct": 31.825,
+  "y_pct": 56.442,
+  "box_conf": 1.0,
+  "ocr_conf": 1.0
+ },
+ {
+  "number": "108",
+  "x_pct": 21.475,
+  "y_pct": 59.365,
+  "box_conf": 1.0,
+  "ocr_conf": 1.0
+ },
+ {
+  "number": "104",
+  "x_pct": 87.325,
+  "y_pct": 75.904,
+  "box_conf": 1.0,
+  "ocr_conf": 1.0
+ },
+ {
+  "number": "109",
+  "x_pct": 49.1,
+  "y_pct": 79.962,
+  "box_conf": 1.0,
+  "ocr_conf": 1.0
+ }
+]

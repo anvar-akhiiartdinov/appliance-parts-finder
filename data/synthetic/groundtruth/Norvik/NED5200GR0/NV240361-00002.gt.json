@@ -1,0 +1,108 @@
+{
+ "image": "NV240361-00002.png",
+ "key": "Norvik/NED5200GR0/NV240361-00002",
+ "reviewed": true,
+ "source": "generator: exact label centres",
+ "callouts": [
+  {
+   "number": "210",
+   "x_pct": 52.402,
+   "y_pct": 9.482
+  },
+  {
+   "number": "202",
+   "x_pct": 71.217,
+   "y_pct": 62.154
+  },
+  {
+   "number": "207",
+   "x_pct": 69.388,
+   "y_pct": 34.812
+  },
+  {
+   "number": "203",
+   "x_pct": 13.101,
+   "y_pct": 41.662
+  },
+  {
+   "number": "208",
+   "x_pct": 54.727,
+   "y_pct": 83.14
+  },
+  {
+   "number": "206",
+   "x_pct": 27.766,
+   "y_pct": 77.243
+  },
+  {
+   "number": "204",
+   "x_pct": 29.28,
+   "y_pct": 61.693
+  },
+  {
+   "number": "209",
+   "x_pct": 44.229,
+   "y_pct": 66.485
+  },
+  {
+   "number": "205",
+   "x_pct": 34.707,
+   "y_pct": 20.726
+  },
+  {
+   "number": "212",
+   "x_pct": 57.398,
+   "y_pct": 49.02
+  },
+  {
+   "number": "211",
+   "x_pct": 22.475,
+   "y_pct": 58.863
+  },
+  {
+   "number": "211",
+   "x_pct": 48.332,
+   "y_pct": 31.751
+  },
+  {
+   "number": "216",
+   "x_pct": 21.43,
+   "y_pct": 72.24
+  },
+  {
+   "number": "213",
+   "x_pct": 18.915,
+   "y_pct": 52.04
+  },
+  {
+   "number": "212",
+   "x_pct": 18.786,
+   "y_pct": 14.214
+  },
+  {
+   "number": "211",
+   "x_pct": 90.323,
+   "y_pct": 67.701
+  },
+  {
+   "number": "214",
+   "x_pct": 36.252,
+   "y_pct": 11.187
+  },
+  {
+   "number": "216",
+   "x_pct": 72.834,
+   "y_pct": 64.86
+  },
+  {
+   "number": "214",
+   "x_pct": 78.383,
+   "y_pct": 9.169
+  },
+  {
+   "number": "213",
+   "x_pct": 40.339,
+   "y_pct": 34.53
+  }
+ ]
+}

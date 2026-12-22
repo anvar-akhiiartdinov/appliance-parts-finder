@@ -1,0 +1,29 @@
+part_number,title,price,availability_status,listing_url,replaced_by
+CD12-98150E,Tub bearing,51.20,in_stock,https://example.com/parts/CD12-98150E,
+CD14-39064J,Inner basket,57.81,discontinued,https://example.com/parts/CD14-39064J,CD67-87593H
+CD18-80083B,Door handle,202.06,in_stock,https://example.com/parts/CD18-80083B,
+CD20-27292H,Tub bearing,47.31,discontinued,https://example.com/parts/CD20-27292H,CD12-98150E
+CD22-81226G,Drum glide,28.78,in_stock,https://example.com/parts/CD22-81226G,
+CD38-57818F,Door handle,185.36,discontinued,https://example.com/parts/CD38-57818F,CD18-80083B
+CD53-28582J,Drum glide,28.20,discontinued,https://example.com/parts/CD53-28582J,CD22-81226G
+CD67-87593H,Inner basket,70.83,in_stock,https://example.com/parts/CD67-87593H,
+CD81-58879K,Door,79.29,in_stock,https://example.com/parts/CD81-58879K,
+CD85-71445G,Toe grille,96.53,in_stock,https://example.com/parts/CD85-71445G,
+N29664316,LED light module,51.12,in_stock,https://example.com/parts/N29664316,
+N34029623,Cabinet,210.61,in_stock,https://example.com/parts/N34029623,
+N36543893,Cabinet,175.93,discontinued,https://example.com/parts/N36543893,N34029623
+N41166577,Drive belt,13.57,in_stock,https://example.com/parts/N41166577,
+N52357637,Top panel,67.68,discontinued,https://example.com/parts/N52357637,
+N57494494,Drive pulley,31.46,in_stock,https://example.com/parts/N57494494,
+N63276665,LED light module,48.89,discontinued,https://example.com/parts/N63276665,N29664316
+N65473260,Door,226.13,in_stock,https://example.com/parts/N65473260,
+N66978313,Compressor,74.36,in_stock,https://example.com/parts/N66978313,
+N67861383,Filter housing,20.39,in_stock,https://example.com/parts/N67861383,
+N74419453,Top panel,62.33,discontinued,https://example.com/parts/N74419453,N52357637
+N75774025,Glass shelf,166.58,in_stock,https://example.com/parts/N75774025,
+N83344304,Drive belt,12.69,discontinued,https://example.com/parts/N83344304,N41166577
+N83450280,Lid hinge,202.21,in_stock,https://example.com/parts/N83450280,
+N84844823,Drive motor,280.43,discontinued,https://example.com/parts/N84844823,
+N84903534,Thermal fuse,36.06,in_stock,https://example.com/parts/N84903534,
+N85231373,Drum roller,14.33,in_stock,https://example.com/parts/N85231373,
+N90489326,Circulation pump,237.06,in_stock,https://example.com/parts/N90489326,

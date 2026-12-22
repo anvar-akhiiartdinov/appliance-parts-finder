@@ -1,0 +1,88 @@
+{
+ "image": "NV240196-00001.png",
+ "key": "Norvik/NVW4510SW0/NV240196-00001",
+ "reviewed": true,
+ "source": "generator: exact label centres",
+ "callouts": [
+  {
+   "number": "107",
+   "x_pct": 43.784,
+   "y_pct": 29.724
+  },
+  {
+   "number": "104",
+   "x_pct": 74.573,
+   "y_pct": 36.194
+  },
+  {
+   "number": "102",
+   "x_pct": 38.273,
+   "y_pct": 59.025
+  },
+  {
+   "number": "103",
+   "x_pct": 38.634,
+   "y_pct": 71.02
+  },
+  {
+   "number": "108",
+   "x_pct": 18.849,
+   "y_pct": 76.212
+  },
+  {
+   "number": "109",
+   "x_pct": 64.3,
+   "y_pct": 55.609
+  },
+  {
+   "number": "112",
+   "x_pct": 85.383,
+   "y_pct": 9.912
+  },
+  {
+   "number": "105",
+   "x_pct": 66.23,
+   "y_pct": 64.229
+  },
+  {
+   "number": "118",
+   "x_pct": 71.056,
+   "y_pct": 28.076
+  },
+  {
+   "number": "116",
+   "x_pct": 31.363,
+   "y_pct": 37.697
+  },
+  {
+   "number": "111",
+   "x_pct": 72.017,
+   "y_pct": 69.849
+  },
+  {
+   "number": "115",
+   "x_pct": 46.657,
+   "y_pct": 39.662
+  },
+  {
+   "number": "110",
+   "x_pct": 13.992,
+   "y_pct": 49.328
+  },
+  {
+   "number": "118",
+   "x_pct": 17.56,
+   "y_pct": 36.291
+  },
+  {
+   "number": "118",
+   "x_pct": 43.169,
+   "y_pct": 20.855
+  },
+  {
+   "number": "113",
+   "x_pct": 47.066,
+   "y_pct": 83.409
+  }
+ ]
+}

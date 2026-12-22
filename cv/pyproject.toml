@@ -1,0 +1,21 @@
+[project]
+name = "callout-detector"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Anvar"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "paddlepaddle (>=3.0,<4)",
+    "paddleocr (>=3.0,<4)",
+    "opencv-python (>=4.9.0)",
+    "pillow (>=10.0.0)",
+    "numpy (>=1.26.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

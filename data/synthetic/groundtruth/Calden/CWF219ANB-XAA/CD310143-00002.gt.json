@@ -1,0 +1,68 @@
+{
+ "image": "CD310143-00002.png",
+ "key": "Calden/CWF219ANB-XAA/CD310143-00002",
+ "reviewed": true,
+ "source": "generator: exact label centres",
+ "callouts": [
+  {
+   "number": "2",
+   "x_pct": 18.765,
+   "y_pct": 16.249
+  },
+  {
+   "number": "1",
+   "x_pct": 44.724,
+   "y_pct": 55.336
+  },
+  {
+   "number": "3-1",
+   "x_pct": 60.307,
+   "y_pct": 24.045
+  },
+  {
+   "number": "9",
+   "x_pct": 31.076,
+   "y_pct": 49.346
+  },
+  {
+   "number": "3",
+   "x_pct": 67.008,
+   "y_pct": 47.017
+  },
+  {
+   "number": "8",
+   "x_pct": 45.583,
+   "y_pct": 45.55
+  },
+  {
+   "number": "5",
+   "x_pct": 46.559,
+   "y_pct": 82.791
+  },
+  {
+   "number": "7",
+   "x_pct": 36.121,
+   "y_pct": 47.54
+  },
+  {
+   "number": "6",
+   "x_pct": 43.433,
+   "y_pct": 31.274
+  },
+  {
+   "number": "4",
+   "x_pct": 17.413,
+   "y_pct": 37.461
+  },
+  {
+   "number": "10",
+   "x_pct": 80.618,
+   "y_pct": 83.258
+  },
+  {
+   "number": "3-2",
+   "x_pct": 41.467,
+   "y_pct": 14.3
+  }
+ ]
+}

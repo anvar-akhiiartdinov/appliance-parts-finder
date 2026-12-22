@@ -1,0 +1,20 @@
+[project]
+name = "appliance-parts-data"
+version = "0.1.0"
+description = "Synthetic catalog generator and Postgres seed loader"
+requires-python = ">=3.12"
+dependencies = [
+    "pillow (>=12.0,<13)",
+    "psycopg[binary] (>=3.2,<4)",
+]
+
+[dependency-groups]
+dev = [
+    "pytest (>=8.0)",
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

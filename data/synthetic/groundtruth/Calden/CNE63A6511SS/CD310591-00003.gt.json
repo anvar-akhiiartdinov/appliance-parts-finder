@@ -1,0 +1,123 @@
+{
+ "image": "CD310591-00003.png",
+ "key": "Calden/CNE63A6511SS/CD310591-00003",
+ "reviewed": true,
+ "source": "generator: exact label centres",
+ "callouts": [
+  {
+   "number": "4",
+   "x_pct": 33.614,
+   "y_pct": 37.73
+  },
+  {
+   "number": "8",
+   "x_pct": 37.051,
+   "y_pct": 37.812
+  },
+  {
+   "number": "1-2",
+   "x_pct": 57.031,
+   "y_pct": 45.251
+  },
+  {
+   "number": "1-3",
+   "x_pct": 83.576,
+   "y_pct": 52.077
+  },
+  {
+   "number": "1",
+   "x_pct": 79.774,
+   "y_pct": 70.463
+  },
+  {
+   "number": "6",
+   "x_pct": 78.61,
+   "y_pct": 26.638
+  },
+  {
+   "number": "2",
+   "x_pct": 46.503,
+   "y_pct": 34.387
+  },
+  {
+   "number": "1-1",
+   "x_pct": 91.142,
+   "y_pct": 74.627
+  },
+  {
+   "number": "13",
+   "x_pct": 29.336,
+   "y_pct": 65.808
+  },
+  {
+   "number": "7",
+   "x_pct": 20.039,
+   "y_pct": 61.266
+  },
+  {
+   "number": "10",
+   "x_pct": 47.795,
+   "y_pct": 45.238
+  },
+  {
+   "number": "5",
+   "x_pct": 52.516,
+   "y_pct": 43.899
+  },
+  {
+   "number": "14",
+   "x_pct": 74.908,
+   "y_pct": 9.68
+  },
+  {
+   "number": "7",
+   "x_pct": 23.04,
+   "y_pct": 75.558
+  },
+  {
+   "number": "5",
+   "x_pct": 62.807,
+   "y_pct": 64.807
+  },
+  {
+   "number": "12",
+   "x_pct": 66.872,
+   "y_pct": 59.955
+  },
+  {
+   "number": "10",
+   "x_pct": 43.493,
+   "y_pct": 61.808
+  },
+  {
+   "number": "3",
+   "x_pct": 86.764,
+   "y_pct": 36.392
+  },
+  {
+   "number": "11",
+   "x_pct": 73.368,
+   "y_pct": 30.306
+  },
+  {
+   "number": "9",
+   "x_pct": 57.139,
+   "y_pct": 24.182
+  },
+  {
+   "number": "14",
+   "x_pct": 58.213,
+   "y_pct": 13.5
+  },
+  {
+   "number": "11",
+   "x_pct": 42.249,
+   "y_pct": 70.952
+  },
+  {
+   "number": "7",
+   "x_pct": 12.606,
+   "y_pct": 36.45
+  }
+ ]
+}

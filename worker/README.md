@@ -1,0 +1,37 @@
+# worker: API and gateway
+
+A Cloudflare Worker (Hono) that serves the built SPA from `../web/dist` and the API:
+
+| Route | What it does |
+|---|---|
+| `POST /api/auth/redeem` · `GET /api/auth/me` · `POST /api/auth/logout` | access code → signed 30-day session cookie |
+| `GET /api/index` | Brand → Model → Diagram tree and a flat model index |
+| `GET /api/diagrams/:id` | parts (supersession resolved in SQL) joined with hotspot positions from R2 |
+| `GET /api/diagrams/:id/image` | the diagram image |
+| `POST /api/chat` | streaming chat on Groq; the system prompt is built here from the diagram's parts |
+| `POST /api/scan` | rating-plate photo → model-number candidates (Groq vision) |
+| `GET /api/search` | Brave web search for the chat (off in the demo) |
+
+Every `/api/*` route except the auth routes needs a session; without the secrets
+it fails closed with 503. Code attempts are rate-limited per IP, and in the demo
+chat and scans have a daily cap per session (KV). Data responses are
+`Cache-Control: private`.
+
+| File | |
+|---|---|
+| `src/index.ts` | routes, the access gate, caps |
+| `src/session.ts` | cookie signing; rotating `ACCESS_CODE` signs every device out |
+| `src/db.ts` | Postgres over Neon's HTTP driver; the recursive supersession query |
+| `src/prompt.ts` | the chat system prompt |
+| `src/chat.ts`, `src/scan.ts` | Groq streaming and plate reading |
+| `src/r2.ts`, `src/keys.ts` | locate a diagram's objects in the bucket |
+
+```sh
+npm install
+npm test             # vitest; Groq and Brave are stubbed
+npm run typecheck
+npx wrangler dev     # :8787 against docker compose; copy .dev.vars.example to .dev.vars first
+```
+
+`wrangler.toml` holds three configurations (local, `demo`, `private`); deploy with
+`--env`. Setup and deployment steps are in `../README.md`.
