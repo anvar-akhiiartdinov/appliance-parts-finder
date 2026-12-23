@@ -1,4 +1,4 @@
-# worker: API and gateway
+# worker: the API
 
 A Cloudflare Worker (Hono) that serves the built SPA from `../web/dist` and the API:
 
@@ -33,5 +33,19 @@ npm run typecheck
 npx wrangler dev     # :8787 against docker compose; copy .dev.vars.example to .dev.vars first
 ```
 
-`wrangler.toml` holds three configurations (local, `demo`, `private`); deploy with
-`--env`. Setup and deployment steps are in `../README.md`.
+`wrangler.toml` holds three configurations (local, `demo`, `private`). Local setup is in
+`../README.md`.
+
+## Deploy
+
+Always pass `--env`. From this folder:
+
+```sh
+(cd ../web && npm run build)
+npx wrangler secret put ACCESS_CODE --env demo         # also SESSION_SECRET, DATABASE_URL, GROQ_API_KEY
+npx wrangler deploy --env demo
+```
+
+The demo also needs its R2 bucket (`npx wrangler r2 bucket create appliance-parts-demo`,
+then `../data/seed/load_r2.sh --remote`), a KV namespace for the caps (its id goes in
+`wrangler.toml`), and a Postgres database loaded with `../data/seed/load_db.py`.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Score hotspot JSON against hand-authored ground truth.
+"""Score hotspot JSON against ground truth.
 
 Ground truth mirrors the raw-diagram tree at
 data/groundtruth/{manufacturer}/{serial}/{name}.gt.json:
@@ -13,12 +13,17 @@ carrying the same number twice is scored as two separate items. They are not
 box annotations and no IoU is computed.
 
 Three numbers matter, and they fail differently:
-  - DETECTION RECALL  - did we find the callout at all, digits ignored?
-    Low means PaddleOCR's detector is missing regions; filters cannot fix it.
-  - DIGIT ACCURACY    - of the callouts found, did we read the right number?
-    Low means a recognition problem.
-  - PRECISION         - of the hotspots emitted, how many are real callouts?
-    Low means the filter chain is too permissive; retune on cached OCR JSON.
+  - DETECTION RECALL  - of all callouts, how many were found, digits ignored?
+    Low means the detector missed them or a filter rejected them; the overlay
+    shows which.
+  - CORRECT           - of all callouts, how many were found with the right
+    number? The gap between this and recall is misreads.
+  - PRECISION         - of the hotspots emitted, how many are a real callout with
+    the right number? Low means the filter chain is too permissive; retune on
+    cached OCR JSON.
+
+F1 combines CORRECT and PRECISION. It covers reviewed diagrams only, when there
+are any: an unreviewed diagram's ground truth is the pipeline's own output.
 
 Usage:
     python src/evaluate.py
@@ -155,7 +160,7 @@ def main(argv: list[str] | None = None) -> int:
               f"{_pct(correct, gt):>10} {_pct(correct, pred):>10}")
 
     print(f"{'diagram':<{width}} {'GT':>4} {'pred':>5} {'recall':>8} "
-          f"{'digit acc':>10} {'precision':>10}")
+          f"{'correct':>10} {'precision':>10}")
     print("-" * (width + 42))
     for r in results:
         mark = "" if r["reviewed"] else "  (seeded)"
@@ -163,11 +168,6 @@ def main(argv: list[str] | None = None) -> int:
               f"{_pct(r['n_matched'], r['n_gt']):>8} "
               f"{_pct(r['n_correct'], r['n_gt']):>10} "
               f"{_pct(r['n_correct'], r['n_pred']):>10}")
-
-    tot_gt = sum(r["n_gt"] for r in results)
-    tot_pred = sum(r["n_pred"] for r in results)
-    tot_matched = sum(r["n_matched"] for r in results)
-    tot_correct = sum(r["n_correct"] for r in results)
 
     print("-" * (width + 42))
     reviewed = [r for r in results if r["reviewed"]]
@@ -181,13 +181,22 @@ def main(argv: list[str] | None = None) -> int:
         _row("seeded only", seeded)
     _row("TOTAL", results)
 
+    # The summary follows the same rule: seeded diagrams would inflate it.
+    scored = reviewed or results
+    tot_gt = sum(r["n_gt"] for r in scored)
+    tot_pred = sum(r["n_pred"] for r in scored)
+    tot_matched = sum(r["n_matched"] for r in scored)
+    tot_correct = sum(r["n_correct"] for r in scored)
+    scope = f"{len(scored)} {'reviewed' if reviewed else 'unreviewed'} diagram(s)"
+
     recall = tot_correct / tot_gt if tot_gt else 0.0
     precision = tot_correct / tot_pred if tot_pred else 0.0
     f1 = 2 * recall * precision / (recall + precision) if (recall + precision) else 0.0
-    print(f"\nEnd-to-end F1 (correct digits, correct place): {f1 * 100:.1f}%")
+    print(f"\nEnd-to-end F1 over {scope} "
+          f"(correct digits, correct place): {f1 * 100:.1f}%")
     print(f"Detection recall {tot_matched}/{tot_gt}, "
-          f"misread {sum(len(r['misread']) for r in results)}, "
-          f"false positives {sum(len(r['false_pos']) for r in results)}")
+          f"misread {sum(len(r['misread']) for r in scored)}, "
+          f"false positives {sum(len(r['false_pos']) for r in scored)}")
 
     if args.verbose:
         for r in results:

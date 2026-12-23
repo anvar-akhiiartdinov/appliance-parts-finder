@@ -1,56 +1,51 @@
-# Callout Detector — OCR-first pipeline (PaddleOCR)
+# cv: callout detection
 
-Turn an appliance exploded-view parts diagram into an **interactive clickable
-diagram**: click a numbered callout → jump to that part (name, part number, price,
-buy link).
+Turns an exploded-view parts diagram into a clickable one: click a numbered callout to
+see that part's name, number, price and buy link.
 
-This is the **OCR-first** pipeline. It replaces an earlier YOLO + EasyOCR approach,
-where the YOLO localization stage stalled at ~33% mAP@50 because
-hand-annotating training boxes was the bottleneck. Here there is **no detector to
-train and nothing to annotate**: PaddleOCR does detection and recognition in one
-pass, and a chain of heuristic filters separates callout numerals from every other
-piece of text on the page.
+PaddleOCR detects and reads the text on the page, and a chain of heuristic filters keeps
+only the callout numbers. There is no detector to train and nothing to annotate. This
+replaces an earlier YOLO + EasyOCR approach, where YOLO stalled at ~33% mAP@50 because
+hand-annotating training boxes was the bottleneck.
 
-See [`callout-detection-pipeline-notes.md`](callout-detection-pipeline-notes.md) for
-the research that led here.
+See [`callout-detection-pipeline-notes.md`](callout-detection-pipeline-notes.md) for the
+research that led here.
 
 ## Results
 
 ### Real manufacturer diagrams
 
-Corpus: **22 diagrams, 3 manufacturers, 5 models**, formats PNG (palette and
-1-bit), WebP and AVIF, from 752x1028 up to 3348x4623. Stock PP-OCRv6 weights,
-default settings, no training of any kind. These diagrams belong to their
-manufacturers, so neither they nor their ground truth are in this repository;
-the synthetic catalog below is the runnable stand-in.
+The corpus is 22 diagrams from 3 manufacturers and 5 models, in PNG (palette and 1-bit),
+WebP and AVIF, from 752x1028 up to 3348x4623. It uses stock PP-OCRv6 weights and default
+settings. The diagrams belong to their manufacturers, so neither they nor their ground
+truth are in this repository; the synthetic catalog below is the runnable stand-in.
 
-Ground truth is reviewer-corrected pipeline output (see "Ground truth" below), so
-diagrams nobody reviewed score 100% by construction. Only the reviewed rows
-measure anything:
+The ground truth is pipeline output corrected by a reviewer (see "Ground truth and
+evaluation"), so a diagram nobody reviewed scores 100% by construction. Only the
+reviewed ones count here:
 
-| | reviewed (16 diagrams, 495 callouts) |
+| | 16 reviewed diagrams, 495 callouts |
 |---|---|
-| Detection recall | **93.1%** |
-| Digit accuracy | **92.3%** |
-| Precision | **97.9%** |
-| End-to-end F1 | **95.9%** |
+| Detection recall | 93.1% |
+| Read correctly | 92.3% |
+| Precision | 97.9% |
+| End-to-end F1 | **95.0%** |
 
-By manufacturer, GE and Whirlpool's full-resolution sheets are essentially solved;
-Samsung and the low-resolution AVIF pages carry nearly all the error. The three
-failure modes, in order of cost:
+GE's and Whirlpool's full-resolution sheets have few errors. Samsung and the
+low-resolution AVIF pages carry nearly all of them. The three failure modes, most costly
+first:
 
-1. **Adjacent callouts merged into one detection region.** `1-8` and `1-7` printed
-   side by side come back as a single unreadable region, losing both. This is the
-   largest single cause of missed callouts and it is a detector behaviour, not
-   something the filters can recover.
-2. **Hallucinated reads off dense hardware graphics.** Control-panel buttons and
-   small repeated brackets produce confident phantom numbers (`888` at 0.93,
-   `1188` at 0.75). They score *higher* than some real callouts, so no confidence
-   threshold separates them.
-3. **Stacked callout lists on low-resolution sources.** The 752x1028 AVIF pages
-   print callouts in vertical columns that merge into one region. `--upscale`
-   does **not** help — `--det-limit-type min` already scales the short side to
-   1600 internally, so it is redundant.
+1. **Adjacent callouts merged into one region.** `1-8` and `1-7` printed side by side
+   come back as a single unreadable region, and both are lost. This is the largest single
+   cause of missed callouts. It happens in the detector, so the filters can't recover it.
+2. **Phantom numbers on dense hardware graphics.** Control-panel buttons, LED arrays and
+   small repeated brackets are read as confident numbers (`888` at 0.93, `1188` at 0.75,
+   also `880` and `88`). Some score higher than real callouts, so no confidence threshold
+   separates them. The periodic-run filter catches only evenly spaced ones, such as
+   dashed borders.
+3. **Stacked callout lists on low-resolution pages.** The 752x1028 AVIF pages print
+   callouts in vertical columns that merge into one region. `--upscale` doesn't help (see
+   "Detector thresholds"); use full-resolution sources where you can.
 
 Runtime is ~15s per page at 1000px and ~30-45s at 2448-3348px, CPU only on Apple
 Silicon (paddlepaddle has no Metal backend). Pages wider than 4000px are
@@ -58,27 +53,26 @@ downscaled by PaddleOCR itself.
 
 ### Synthetic catalog
 
-`../data/generator` draws 32 diagrams for 10 invented models and records where it
-put every label, so this ground truth is **independent of the pipeline**, which the
-real corpus's is not (see "Ground truth" below).
+`../data/generator` draws 32 diagrams for 10 invented models and records where it put
+every label. Unlike the real corpus's, this ground truth is independent of the pipeline.
 
 | | 32 diagrams, 868 labels |
 |---|---|
-| Detection recall | **98.4%** (854 / 868) |
-| Digit accuracy | **98.2%** (2 misread) |
-| Precision | **99.8%** (0 false positives) |
+| Detection recall | 98.4% (854 / 868) |
+| Read correctly | 98.2% (852 / 868) |
+| Precision | 99.8% (852 / 854) |
 | End-to-end F1 | **99.0%** |
 
-The errors reproduce failure mode 1 above rather than anything new. 13 of the 14
-missed labels are pairs printed side by side on one line (`120` beside `110`), which
-PaddleOCR returns as one region that the callout-shape filter rejects; the same merge
-turned `4` and `8` into a confident `48`. The other misread is a leader line touching
-a numeral, read as an extra digit (`117` as `1171`). Runtime was 13 minutes for the
-32 pages, CPU only.
+Most of the errors are failure mode 1. Seven pairs of labels printed side by side came
+back as one region each. Six were read as a pair, such as `120 110`, and rejected by the
+callout-shape filter, so both labels were lost. The seventh, `4` and `8`, was read as a
+confident `48`, which counts as one miss and one misread. That makes 13 of the 14 missed
+labels; the last is a lone `5` that the detector never boxed. The other misread is a
+leader line touching a numeral, read as an extra digit (`117` as `1171`). There were no
+false positives. Runtime was 13 minutes for the 32 pages, CPU only.
 
-The synthetic sheets are clean renders: no scanning noise, no low-resolution
-sources, no labels crowded together. They show the pipeline works end to end on
-data anyone can regenerate, not that it beats the real-corpus numbers above.
+The synthetic sheets are clean renders, with no scanning noise, low-resolution sources or
+crowded labels. The score says little about harder pages, but anyone can reproduce it:
 
 ```bash
 cd ../data && python -m generator          # images + ground truth
@@ -105,37 +99,33 @@ diagram image
                               + parts.json → click → part panel
 ```
 
-Two design choices are worth knowing before you change anything:
+Two things to know before changing anything:
 
-**Stages 1 and 2 are separate processes with a JSON cache between them.** OCR costs
-15–30s per page on CPU; filtering costs milliseconds. Because raw detections are
-written to disk *unfiltered*, you can retune any threshold and re-score instantly
-without re-running the model.
-
-**Filters annotate, they never drop.** A rejected detection stays in the list with a
-`reject` reason, which is what lets `overlay.py` draw *why* something was discarded.
-A missing callout shows up as a red box with a label, not as an absence.
+- **OCR and filtering are separate stages with a JSON cache between them.** OCR takes
+  15–45s per page on CPU; filtering takes milliseconds. The cache holds the unfiltered
+  detections, so you can change a threshold and re-score without re-running the model.
+- **Filters mark detections instead of deleting them.** A rejected detection keeps a
+  `reject` reason, and `overlay.py` draws it as a red box with that reason.
 
 ## Setup
 
-System Python 3.14 is too new for the paddle stack. This repo pins 3.12 via
-pyenv and manages dependencies with Poetry:
+Python 3.14 is too new for the paddle stack, so this project pins 3.12 with pyenv and
+manages dependencies with Poetry:
 
 ```bash
 pyenv install 3.12.14   # if not already installed
 poetry install
 ```
 
-Poetry creates the virtualenv in `.venv/` (see `poetry.toml`). Run commands
-with `poetry run ...` or `poetry shell`.
+Poetry creates the virtualenv in `.venv/` (see `poetry.toml`). Run commands with
+`poetry run ...`, or activate `.venv` first as below.
 
-Model weights (~50 MB, PP-OCRv6) download automatically on first run.
+Model weights (PP-OCRv6, about 130 MB) download automatically on first run.
 
 ## Repo layout
 
-Source diagrams sit in a raw tree, `../data/synthetic/images` by default
-(override with `--raw-root` or `$RAW_DIAGRAMS_ROOT`), and **every artifact
-mirrors that tree**:
+Source diagrams sit in a raw tree, `../data/synthetic/images` by default (override with
+`--raw-root` or `$RAW_DIAGRAMS_ROOT`). Every artifact mirrors that tree:
 
 ```
 {raw}/
@@ -157,7 +147,7 @@ src/
   build_hotspots.py      [2] raw OCR JSON -> hotspot JSON (+ overlay)
   overlay.py             debug renderer: green = kept, red = rejected + why
   build_groundtruth.py   ground truth = output + reviewer corrections
-  evaluate.py            hotspots vs ground truth -> recall / accuracy / precision
+  evaluate.py            hotspots vs ground truth -> recall / precision / F1
   build_html.py          [3] image + hotspots + parts -> clickable HTML
   template.html          HTML/SVG/JS shell used by build_html.py
   migrate_groundtruth.py one-off: re-home flat .gt.json into the tree
@@ -166,11 +156,9 @@ outputs/{brand}/{model}/{name}.{hotspots.json,overlay.png,html}
 .parts_cache/{brand}/{model}/{name}.parts.json results.json sliced per diagram
 ```
 
-A diagram's identity is its path relative to the raw tree with the
-extension dropped and the redundant `diagrams/` level squeezed out — its
-**key**, e.g. `Norvik/NVW4510SW0/NV240101-00001`. Every stage keys off that
-rather than the bare filename, so two models can both contain a `00001.jpg`
-without colliding.
+Each diagram is identified by its key: its path relative to the raw tree, without the
+extension or the `diagrams/` level, e.g. `Norvik/NVW4510SW0/NV240196-00001`. Every stage
+uses the key rather than the bare filename, so two models can both contain a `00001.jpg`.
 
 ## Workflow
 
@@ -187,7 +175,7 @@ python src/run_pipeline.py --scope Norvik/NVW4510SW0
 # Point at another diagram tree
 python src/run_pipeline.py --raw-root /path/to/diagrams
 
-# Retune filters against cached OCR — seconds, not minutes
+# Retune filters against cached OCR (takes seconds)
 python src/run_pipeline.py --skip-ocr --size-band-hi 2.0
 
 # Rebuild ground truth from output + reviewer corrections
@@ -198,111 +186,101 @@ python src/evaluate.py --gt-dir ../data/synthetic/groundtruth --verbose
 python src/evaluate.py --gt-dir ../data/synthetic/groundtruth --scope Calden
 ```
 
-Then open `outputs/**/*.overlay.png` to eyeball the filter verdicts and
+Then open `outputs/**/*.overlay.png` to check the filter verdicts and
 `outputs/**/*.html` for the finished diagram.
 
-`run_pipeline.py` constructs PaddleOCR **once per run** rather than once per image,
-which saves roughly ten seconds of model load per diagram over shell-looping the
-stage CLIs. Those CLIs still work standalone on a single image and take the same
-`--raw-root` convention:
+`run_pipeline.py` loads PaddleOCR once per run, which saves about ten seconds per diagram
+over calling the stage CLIs in a loop. The CLIs also work on a single image:
 
 ```bash
-python src/detect_callouts.py --image ../data/synthetic/images/Norvik/NVW4510SW0/diagrams/NV240101-00001.png --out outputs/
-python src/build_hotspots.py  --ocr .ocr_cache/Norvik/NVW4510SW0/NV240101-00001.ocr.json --out outputs/
+python src/detect_callouts.py --image ../data/synthetic/images/Norvik/NVW4510SW0/diagrams/NV240196-00001.png
+python src/build_hotspots.py --ocr .ocr_cache/Norvik/NVW4510SW0/NV240196-00001.ocr.json --out outputs/
 ```
 
 ### Adding diagrams
 
-Put them in `{raw}/{brand}/{model}/diagrams/`, then
-`python src/run_pipeline.py --scope {brand}/{model}`. Part tables come from that
-model's `results.json` automatically — no manual step. A hand-written
-`parts.json` beside the diagrams still wins if one is present (the lookup walks
-upward, so a brand-wide table works too), and `data/parts.json` is the last
-resort.
+Put them in `{raw}/{brand}/{model}/diagrams/`, then run
+`python src/run_pipeline.py --scope {brand}/{model}`. Part tables come from that model's
+`results.json`. If it has no entry for a diagram, the pipeline uses a hand-written
+`parts.json` beside the diagrams (the lookup walks upward, so a brand-wide table works
+too), then `data/parts.json`.
 
 ## The filter chain
 
-Applied in this order by `filters.py`. Every threshold is a CLI flag on
+`filters.py` applies these in order. Nearly every threshold is a CLI flag on
 `build_hotspots.py` and `run_pipeline.py`.
 
-| # | Filter | Rule | What it removes |
-|---|--------|------|-----------------|
-| 1 | confusable norm | on tokens of **2–8** chars **starting with a digit**, map `O→0 l→1 S→5 B→8` …; keep only if the *whole* token becomes a callout | recovers `l8` → `18` |
-| 2 | callout shape | must match `^\d{1,4}[A-Z]?(-\d{1,3})?$` after stripping edge punctuation | `Load Size`, `GREASE`, `1. Freezer`, `SEE PAGE #7`, `(ART NO. WH1023 C23)` |
-| 3 | rec score | `≥ --min-rec-score` (0.60) | garbage read off leader lines |
-| 4 | value sanity | no leading zero in either part, main in `1..--max-value` (9999) | `0000` off rivets; `02` off a bracket; `9-04` date stamps |
-| 5 | **page number** | dash-wrapped number (`-118-`) in the bottom `--page-number-margin` (8%) of the page | LG's per-sheet page number |
-| 6 | aspect ratio | `0.15 ≤ w/h ≤ 6.0` | line fragments, hatching |
-| 7 | **size band** | height within `[0.6, 2.2] ×` the **page's own median** glyph height | dial labels, SKU stickers, sheet titles |
-| 8 | isolation | reject a callout with a non-numeric neighbour on its baseline. **Off by default** | (see below) |
-| 9 | exclude region | `--exclude-region X1,Y1,X2,Y2` in percent, repeatable. **Off by default** | fixed page furniture |
-| 10 | **periodic run** | reject ≥4 same-value detections that are collinear *and* evenly pitched | dashed borders read as a column of `11` |
-| 11 | NMS | merge boxes with IoU > 0.5, keep the better read | duplicate boxes on one numeral |
+| # | Filter | Rule | What it's for |
+|---|--------|------|---------------|
+| 1 | confusable norm | on tokens of 2–8 chars starting with a digit, map `O→0 l→1 S→5 B→8` …; keep only if the whole token becomes a callout | recovers `5l` → `51` |
+| 2 | callout shape | must match `^\d{1,4}[A-Z]?(-\d{1,3})?$` after stripping edge punctuation | removes `Load Size`, `GREASE`, `1. Freezer`, `SEE PAGE #7`, `(ART NO. WH1023 C23)` |
+| 3 | rec score | `≥ --min-rec-score` (0.60) | removes garbage read off leader lines |
+| 4 | value sanity | no leading zero in either part, main in `1..--max-value` (9999) | removes `0000` off rivets, `02` off a bracket, `9-04` date stamps |
+| 5 | page number | dash-wrapped number (`-118-`) in the bottom `--page-number-margin` (8%) of the page | removes LG's per-sheet page number |
+| 6 | aspect ratio | `0.15 ≤ w/h ≤ 6.0` | removes line fragments, hatching |
+| 7 | size band | height within `[0.6, 2.2] ×` the page's own median glyph height | removes dial labels, SKU stickers, sheet titles |
+| 8 | isolation | reject a callout with a non-numeric neighbour on its baseline; off by default | see below |
+| 9 | exclude region | `--exclude-region X1,Y1,X2,Y2` in percent, repeatable; off by default | removes fixed page furniture |
+| 10 | periodic run | reject ≥4 same-value detections that are collinear and evenly pitched | removes dashed borders read as a column of `11` |
+| 11 | NMS | merge boxes with IoU > 0.5, keep the better read | removes duplicate boxes on one numeral |
 
-Filter 2 is the one that keeps having to change as manufacturers arrive, and it is
-the first place to look when a new brand comes back nearly empty.
+Filter 2 has had to change for new manufacturers, so check it first when a new brand
+comes back nearly empty:
 
-- **Samsung numbers sub-parts `5-1` … `5-9`.** A digits-only pattern threw every one
-  away — on some pages that was most of the diagram. `--no-subcallouts` restores the
-  old behaviour.
-- **LG suffixes every callout with a letter** (`141A`, `630Q`, `133E`). Nine
-  `LRFOC2606S` sheets carry 164 of them and a digits-only pattern rejected all 164.
-  Worse than the miss was what filter 1 then did with them: `B→8` and `D→0` quietly
-  rewrote `141B` into `1418` and `145D` into `1450`, so a third of the page arrived
-  in the hotspot file **numbered wrongly but looking perfectly valid**. A silent
-  corruption beats a visible gap only from the pipeline's point of view.
+- **Samsung** numbers sub-parts `5-1` … `5-9`. A digits-only pattern rejected all of
+  them, which on some pages was most of the diagram. `--no-subcallouts` restores that
+  behaviour.
+- **LG** adds a letter to every callout (`141A`, `630Q`, `133E`). Nine `LRFOC2606S`
+  sheets carry 164 of them, and a digits-only pattern got none right. Filter 1 turned
+  about a third into valid-looking wrong numbers (`141B` into `1418`, `145D` into
+  `1450`) that reached the hotspot file, and the rest were rejected.
 
-The suffix is a single **uppercase** letter. Lowercase tails in this corpus are never
-callouts, only stray reads off hatching (`0m`, `4M`, `D0`, all at rec<0.6), and
-admitting them just hands filter 1 more junk to launder into numbers.
+The suffix must be a single uppercase letter. In this corpus a lowercase tail is never a
+callout, only a stray read off hatching (such as `0m`), and accepting those would give
+filter 1 more junk to turn into numbers.
 
-Filter 7 is what makes this portable across resolutions. Callouts on a page are set
-in one type size, so calibrating against that page's own median height — rather
-than fixed pixel bounds — handles 752×1028 and 3348×4623 with one setting.
+Filter 7 lets one setting cover every resolution. Callouts on a page share one type size,
+so it calibrates against that page's median height instead of fixed pixel bounds. The
+same setting handles 752×1028 and 3348×4623.
 
-### Defaults that were wrong first
+### Defaults corrected by measurement
 
-Each of these was measured over the corpus, not guessed. They are the non-obvious
-part of the pipeline, so changing them without re-measuring is how it regresses.
+Each of these was measured over the corpus. Re-measure before changing one.
 
 - **`--max-value` is 9999, not 999.** Four-digit callouts are real (`1001`–`1072` on
-  one fridge). A 999 ceiling silently deleted 50 genuine callouts from one page.
-- **Isolation is OFF.** "A callout stands alone, so a digit with a neighbour is
-  embedded text" sounds right and cost real callouts three separate times. Measured
-  over 22 diagrams it rejected 7 detections, **6 of them read at rec=1.00** and all
-  6 genuine (`40-1`, `31`, `1-6`, `2-4`, `29`, `7`). Its intended target never
-  reaches it: PaddleOCR returns the footer as one token, which filter 2 kills.
-- **Confusable substitution skips single characters, and anything not starting with
-  a digit.** With no neighbouring digits to corroborate, swapping one letter is a coin
-  flip — a lone `B` became a phantom `8`. The leading-digit rule costs nothing (every
-  callout in the corpus starts with one) and kills the one shape that reliably got
-  laundered into a false positive: LG's `B06` view marker, printed at exactly callout
-  size and so invisible to the size band, arriving as callout `806` on four sheets.
-- **Confusable substitution currently rescues nothing.** Measured over the whole
-  cached corpus it fires on three non-LG tokens — `S8O`, `0O`, `D0` — and all three
-  are sub-threshold junk that filter 3 discards anyway. It is kept for a future
-  corpus of softer scans, but before the letter suffix reached filter 2 it was a net
-  *negative*: its only real work was corrupting LG callouts. Re-measure before
-  trusting it.
-- **The page-number filter needs both signals.** Dash wrapping is the strong one —
-  nothing else on these sheets is typeset `-118-` — but it is paired with the bottom
-  margin so that a real callout which only *looks* wrapped, because the detector
-  swallowed leader line on both sides, stays safe in the drawing body. Note the
-  filter runs before the size band on purpose: an LG page number is set larger than
-  the callouts (38px against a 27px median) and would otherwise drag the
-  calibration.
+  one fridge). A ceiling of 999 dropped 50 real callouts from one page.
+- **Isolation is off.** It assumes that a digit with a neighbour is part of other text.
+  Over 22 diagrams it rejected 7 detections, and 6 of them were real callouts read at
+  rec=1.00 (`40-1`, `31`, `1-6`, `2-4`, `29`, `7`). The footer it was meant to catch never
+  reaches it: PaddleOCR returns the footer as one token, which filter 2 rejects.
+- **Confusable substitution skips single characters and anything not starting with a
+  digit.** With no neighbouring digits to check against, swapping one letter is a guess:
+  a lone `B` became a phantom `8`. The leading-digit rule costs nothing, because every
+  callout in the corpus starts with one. It also stops LG's `B06` view marker, which is
+  printed at callout size, so the size band lets it through; it used to arrive as callout
+  `806` on four sheets.
+- **Confusable substitution has not rescued a real callout yet.** Over the whole cached
+  corpus, the non-LG tokens it changed (`S8O`, `0O`, `D0`) were low-confidence junk that
+  filter 3 discards anyway. Before filter 2 accepted letter suffixes it did harm, by
+  corrupting LG callouts. It is kept for a future corpus of softer scans; re-measure
+  before relying on it.
+- **The page-number filter needs both signals.** Nothing else on these sheets is typeset
+  like `-118-`, but a real callout can look wrapped in dashes when the detector picks up
+  leader line on both sides. Requiring the bottom margin as well protects those. The
+  filter runs before the size band because an LG page number is larger than the callouts
+  (38px against a 27px median) and would skew the calibration.
 - **Leading zeros are rejected**, including in the sub-part (`9-04` is a date stamp).
-- **The size band ceiling is 2.2, not 1.6.** The detector often swallows a few pixels
-  of the leader line touching a numeral, inflating that box well past the page
+- **The size band ceiling is 2.2, not 1.6.** The detector often picks up a few pixels of
+  the leader line touching a numeral, which makes that box much taller than the page
   median. Recall plateaus at 2.2; sheet titles run 3–4× and are still caught.
-- **The periodic-run filter is value-scoped on purpose.** Manufacturers *do* print
-  callout lists as evenly-spaced columns — but with different values. Only a
-  collinear, evenly-pitched run of the *same* value is line-art noise. On one
-  Whirlpool page a single dashed border produced 11 phantom callouts this way.
+- **The periodic-run filter compares values.** Manufacturers do print callout lists as
+  evenly spaced columns, but with different values. Only a collinear, evenly spaced run
+  of the same value is line-art noise. On one Whirlpool page a single dashed border
+  produced 11 phantom callouts this way.
 
 ### Tuning guide
 
-Work from the overlay PNGs; the reject label names the knob.
+Work from the overlay PNGs; the reject label names the filter to adjust.
 
 | Symptom | Try |
 |---|---|
@@ -311,50 +289,45 @@ Work from the overlay PNGs; the reject label names the knob.
 | Real callouts labeled `not_digits` on a new brand | check its callout grammar (letter suffix? sub-parts?) against filter 2 |
 | Real callouts labeled `page_number` | lower `--page-number-margin`, or `0` to disable |
 | Real callouts labeled `periodic_run` | raise `--periodic-min-run`, or `0` to disable |
-| Callouts with **no box at all** | a detector miss — filters cannot reach it. See "Detector thresholds" |
-| Phantom numbers on hardware graphics | no reliable fix today; see Known limitations |
+| Callouts with no box at all | the detector missed them, so no filter can help; see "Detector thresholds" |
+| Phantom numbers on hardware graphics | no reliable fix today; see failure mode 2 under "Results" |
 
-### Detector thresholds: leave them alone
+### Detector thresholds
 
-Loosening stage 1 to catch more regions is the obvious instinct and it **makes
-results worse**. On the earlier 7-diagram corpus, defaults gave 99.5% recall / 100%
-precision; `--det-box-thresh 0.3 --det-unclip-ratio 2.2` gave 97.7% / 98.6%.
+Leave these at their defaults. Loosening them to catch more regions makes results worse.
+On the earlier 7-diagram corpus the defaults gave 99.5% recall / 100% precision;
+`--det-box-thresh 0.3 --det-unclip-ratio 2.2` gave 97.7% / 98.6%. It recovered the one
+callout the defaults missed, lost five others and invented three.
 
-It recovers the one callout the defaults miss, loses five others and invents three.
-The mechanism matters: a higher unclip ratio inflates *every* box, which raises the
-page's median glyph height (45px → 51px on one page), which shifts the
-self-calibrating size band in filter 6 out from under the real callouts. **Stage 1
-and stage 2 are coupled through that median.** If you do loosen the detector,
-re-check the size band.
+The cause is the size band. A higher unclip ratio enlarges every box, which raises the
+page's median glyph height (45px → 51px on one page) and moves filter 7's band away from
+the real callouts. If you do loosen the detector, re-check the size band.
 
-`--upscale` is likewise redundant: `--det-limit-type min` already scales the short
-side up to `--det-limit-side-len`, so upscaling first changes nothing (measured: 105
-callouts at 1.0x, 105 at 2.0x, 100 at 3.0x on the AVIF pages).
+`--upscale` doesn't help either, because `--det-limit-type min` already scales the short
+side up to `--det-limit-side-len` (1600). On the AVIF pages it found 105 callouts at
+1.0x, 105 at 2.0x and 100 at 3.0x.
 
 ## Output schema
 
-`build_hotspots.py` emits exactly what the pre-existing `build_html.py` expects, so
-the HTML stage is shared with the old YOLO pipeline unchanged and the two remain
-swappable:
+`build_hotspots.py` writes the same format as the old YOLO pipeline, so `build_html.py`
+needed no changes:
 
 ```json
 [{"number": "557", "x_pct": 41.2, "y_pct": 63.5, "box_conf": 0.98, "ocr_conf": 0.99}]
 ```
 
-Two conventions carried over deliberately:
-
-- **Not deduplicated by number.** The same callout legitimately appears more than
-  once per page (a part used in two symmetric places — `250` and `18` twice on
-  `G2401562-00001`, `142` three times on `G0606110-00001`). Each occurrence is its
-  own hotspot; many hotspots map to one `parts.json` entry.
-- **Low-confidence reads are kept with `number: null`**, not dropped, so
-  `template.html` renders them red for manual review rather than losing them
-  silently.
+- **Numbers are not deduplicated.** The same callout can appear more than once on a page,
+  for example when a part is used in two symmetric places (`250` and `18` twice on
+  `G2401562-00001`, `142` three times on `G0606110-00001`). Each occurrence is its own
+  hotspot, and they all map to one `parts.json` entry, so the hotspot count is not a
+  part count.
+- **`number` can be `null`.** A read below `--ocr-min-conf` (0.30) keeps its hotspot
+  without a number, and `template.html` shows it in red for review. With the default
+  settings this never happens, because filter 3 already rejects reads below 0.60.
 
 ## Ground truth and evaluation
 
-`data/groundtruth/{brand}/{model}/{name}.gt.json` lists the callouts a human
-can see on the page:
+`data/groundtruth/{brand}/{model}/{name}.gt.json` lists the callouts on the page:
 
 ```json
 {"image": "50047587-00003.png", "key": "Samsung/RB12J8896S4:AA-00/50047587-00003",
@@ -362,16 +335,14 @@ can see on the page:
  "callouts": [{"number": "18-2", "x_pct": 30.1, "y_pct": 7.3}]}
 ```
 
-These are **digit lists with approximate positions, not box annotations** — the
-coordinates only decide which prediction corresponds to which ground-truth item, so
-a page carrying `18` twice scores as two items. Nothing here requires drawing boxes,
-which is the whole point of dropping YOLO.
+These are numbers with approximate positions, not box annotations. The positions only
+decide which prediction is matched to which callout, so a page with `18` twice is scored
+as two callouts.
 
-### How it is built, and what that does not prove
+### How it is built
 
-Ground truth is **not independently authored**. `build_groundtruth.py` seeds it from
-the pipeline's own output, then applies reviewer corrections recorded in
-`data/groundtruth_corrections.json`:
+`build_groundtruth.py` starts from the pipeline's own output and applies reviewer
+corrections from `data/groundtruth_corrections.json`:
 
 ```
 drop   a false positive the pipeline emitted
@@ -379,52 +350,38 @@ fix    a value it misread, keeping the position
 add    a callout the detector never proposed a box for
 ```
 
-The consequence is unavoidable and worth stating plainly: **for a diagram nobody
-reviewed, the ground truth IS the output**, so it scores 100% by construction and
-proves nothing. Every file carries a `reviewed` flag and `evaluate.py` reports the
-two populations on separate rows — read the `REVIEWED` row, ignore `seeded only`.
+So a diagram nobody reviewed is compared with its own output and scores 100% by
+construction. Each file has a `reviewed` flag. `evaluate.py` prints reviewed and seeded
+diagrams on separate rows and computes F1 from the reviewed ones only.
 
-Currently **16 of 22 diagrams are reviewed**. To review another: open its
+16 of the 22 diagrams are reviewed. To review another, open its
 `outputs/**/*.overlay.png` beside the source diagram, add an entry to
 `groundtruth_corrections.json` with `"reviewed": true`, and re-run
 `build_groundtruth.py`. Corrections are matched by value and approximate position,
-so rebuilding after a filter change keeps them applied.
+so they still apply after a filter change.
 
-Even on reviewed pages this measures "no errors found by inspection" rather than
-ground truth in the strict sense — a false positive the reviewer also missed stays
-invisible.
+A reviewed score is still not fully independent: a false positive that the reviewer also
+missed stays invisible.
 
-`evaluate.py` reports three numbers that fail for different reasons:
+### What `evaluate.py` reports
 
-- **Detection recall** — was the callout found at all, digits ignored? Low means
-  PaddleOCR's *detector* missed regions, and no filter change will help.
-- **Digit accuracy** — of those found, was the number read correctly? A *recognition*
-  problem.
-- **Precision** — of the hotspots emitted, how many are real? Low means the *filter
-  chain* is too permissive; retune against the cached `.ocr.json`.
+- **Detection recall**: the share of callouts that were found, whatever number was read.
+  When it's low, check the overlay: a red box means a filter rejected the callout, no box
+  means the detector missed it.
+- **Read correctly** (`correct` in the output): the share of callouts found with the right
+  number. The gap between this and detection recall is misreads.
+- **Precision**: the share of hotspots that are a real callout with the right number. When
+  it's low, the filter chain is too permissive; retune it against the cached `.ocr.json`.
+- **F1**: combines "read correctly" and precision.
 
 ## Known limitations
 
-- **Merged adjacent callouts.** Two callouts printed side by side (`1-8  1-7`) or
-  stacked in a column come back as one unreadable region and both are lost. This is
-  the biggest single source of missed callouts. It happens in stage 1, so no filter
-  can recover it.
-- **Hallucinated numbers on dense hardware graphics.** Control-panel buttons, LED
-  arrays and repeated brackets produce confident phantom reads (`888` @ 0.93,
-  `1188` @ 0.75, `880`, `88`). They outscore some genuine callouts, so there is no
-  confidence threshold that separates them. The periodic-run filter catches only the
-  regularly-spaced subset (dashed borders).
-- **Low-resolution sources.** The 752×1028 AVIF pages merge stacked callout lists.
-  Prefer full-resolution sources; `--upscale` does not help (see above).
-- **Duplicate numbers per diagram** are handled by design, but it means hotspot count
-  is not a proxy for distinct part count.
-- **Dense clusters with crossing leader lines** — attributing a number to the right
-  *part* can misfire even when the number is read correctly. Nothing in this pipeline
-  attempts leader-line tracing.
-- **Part tables come from each model's `results.json`**, sliced per diagram, so
-  hotspots resolve to part numbers and prices. Where two rows share one callout
-  number (~2% of rows in the real corpus) the first wins — a hotspot can only
-  point at one part.
-- **Cross-manufacturer generalization is now partly tested** — GE, Samsung and
-  Whirlpool all work, but only after Samsung forced the sub-callout change. Assume a
-  fourth brand will surface a convention nobody has seen and check its overlays first.
+Besides the three failure modes under "Results":
+
+- **Crossing leader lines.** In a dense cluster a number can be read correctly but
+  attributed to the wrong part. Nothing here traces leader lines.
+- **Shared callout numbers.** Where two rows in `results.json` share one callout number
+  (~2% of rows in the real corpus) the first wins, because a hotspot can point at only one
+  part.
+- **New manufacturers.** Samsung's sub-parts and LG's letter suffixes each needed a change
+  to filter 2. Expect the next brand to need one too, and check its overlays first.
