@@ -73,12 +73,6 @@ Filter heuristics (no training required):
 - **Isolation check** — callout numbers stand alone (no neighboring text within a
   small pixel radius), unlike body text/labels.
 
-### Caveat / open item
-PaddleOCR model weights download from a Baidu CDN, which was not reachable from the
-current sandboxed environment (not on the allowed network egress list) — so this
-approach is a reasoned recommendation, **not yet empirically verified** against the
-actual diagram set.
-
 **Next step:** run PaddleOCR (det + rec) locally against ~5 of the 20 sample images,
 eyeball precision/recall on true callouts vs. false positives (leader lines, part
 outlines, stray body text) before deciding whether to fully retire the YOLO stage.

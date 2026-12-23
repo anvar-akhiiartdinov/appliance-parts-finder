@@ -7,9 +7,11 @@ price, stock and a buy link, from a Postgres catalog. A chat assistant answers q
 about the diagram on screen.
 
 **Live demo:** https://appliance-parts-demo.appliance-helper.workers.dev, on a synthetic
-catalog (access code on request). Everything in it (brands, models, parts, diagrams) is
-invented by [`data/generator`](data/generator), so the repo runs end to end without any
-third-party data.
+catalog. For an access code, email anvar.akhi@fixappai.dev.
+
+Everything in the catalog (brands, models, parts, diagrams) is invented by
+[`data/generator`](data/generator), so the repo runs end to end without any third-party
+data.
 
 ## What it does
 
@@ -128,4 +130,5 @@ regenerate the synthetic catalog or re-run detection, see
 
 ## License
 
-All rights reserved; see [LICENSE](LICENSE). The code is published to be read.
+You may read the code and run it locally to test and evaluate it. Any other use, such as
+hosting or redistributing it, needs written permission; see [LICENSE](LICENSE).

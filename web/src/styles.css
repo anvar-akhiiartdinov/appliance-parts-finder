@@ -1364,3 +1364,14 @@ body {
   margin: 0;
   text-align: center;
 }
+
+.access-gate-help {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.access-gate-help a {
+  color: var(--accent);
+}

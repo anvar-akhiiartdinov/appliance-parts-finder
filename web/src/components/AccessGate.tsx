@@ -76,6 +76,9 @@ export function AccessGate({ children }: { children: ReactNode }) {
           </p>
         )}
       </form>
+      <p className="access-gate-help">
+        Need a code? Email <a href="mailto:anvar.akhi@fixappai.dev">anvar.akhi@fixappai.dev</a>
+      </p>
     </main>
   );
 }

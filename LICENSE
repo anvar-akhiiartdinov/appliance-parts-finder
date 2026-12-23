@@ -1,8 +1,15 @@
-Copyright (c) 2026 Anvar Akhiiartdinov. All rights reserved.
+Copyright (c) 2026 Anvar Akhiiartdinov. All rights reserved, except as
+permitted below.
 
-This repository is published so its code can be read and evaluated. No license
-is granted to copy, modify, distribute, host or otherwise use any part of it
-without prior written permission from the copyright holder.
+You may read this repository, copy it to a computer you control, run it there,
+and change your local copy, but only to test and evaluate it.
+
+Any other use, including distributing the code or a modified version of it,
+hosting it for others, or using it in another product or service, needs prior
+written permission from the copyright holder.
+
+The software is provided "as is", without warranty of any kind. The copyright
+holder is not liable for any claim or damages arising from its use.
 
 The brands, models, part numbers and diagrams in data/synthetic are invented
 and do not describe real products.
