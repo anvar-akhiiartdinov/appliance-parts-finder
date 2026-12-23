@@ -26,12 +26,17 @@ chat and scans have a daily cap per session (KV). Data responses are
 | `src/chat.ts`, `src/scan.ts` | Groq streaming and plate reading |
 | `src/r2.ts`, `src/keys.ts` | locate a diagram's objects in the bucket |
 
+Copy `.dev.vars.example` to `.dev.vars` once, then:
+
 ```sh
 npm install
-npm test             # vitest; Groq and Brave are stubbed
+npm test
 npm run typecheck
-npx wrangler dev     # :8787 against docker compose; copy .dev.vars.example to .dev.vars first
+npx wrangler dev
 ```
+
+The tests run on vitest, with Groq and Brave stubbed. `wrangler dev` serves :8787 and uses
+docker compose's Postgres.
 
 `wrangler.toml` holds three configurations (local, `demo`, `private`). Local setup is in
 `../README.md`.
@@ -42,9 +47,11 @@ Always pass `--env`. From this folder:
 
 ```sh
 (cd ../web && npm run build)
-npx wrangler secret put ACCESS_CODE --env demo         # also SESSION_SECRET, DATABASE_URL, GROQ_API_KEY
+npx wrangler secret put ACCESS_CODE --env demo
 npx wrangler deploy --env demo
 ```
+
+Set `SESSION_SECRET`, `DATABASE_URL` and `GROQ_API_KEY` the same way as `ACCESS_CODE`.
 
 The demo also needs its R2 bucket (`npx wrangler r2 bucket create appliance-parts-demo`,
 then `../data/seed/load_r2.sh --remote`), a KV namespace for the caps (its id goes in

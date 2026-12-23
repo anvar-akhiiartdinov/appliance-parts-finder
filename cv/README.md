@@ -75,10 +75,13 @@ The synthetic sheets are clean renders, with no scanning noise, low-resolution s
 crowded labels. The score says little about harder pages, but anyone can reproduce it:
 
 ```bash
-cd ../data && python -m generator          # images + ground truth
-cd ../cv && python src/run_pipeline.py      # defaults to ../data/synthetic/images
+cd ../data && python -m generator
+cd ../cv && python src/run_pipeline.py
 python src/evaluate.py --gt-dir ../data/synthetic/groundtruth
 ```
+
+The generator draws the images and their ground truth, and the pipeline reads those images
+by default.
 
 ## How it works
 
@@ -113,7 +116,7 @@ Python 3.14 is too new for the paddle stack, so this project pins 3.12 with pyen
 manages dependencies with Poetry:
 
 ```bash
-pyenv install 3.12.14   # if not already installed
+pyenv install --skip-existing 3.12.14
 poetry install
 ```
 
@@ -162,29 +165,18 @@ uses the key rather than the bare filename, so two models can both contain a `00
 
 ## Workflow
 
-```bash
-source .venv/bin/activate
+Activate the environment with `source .venv/bin/activate`, then:
 
-# Everything: OCR -> filter -> overlay -> HTML, mirroring the tree
-python src/run_pipeline.py
-
-# Scope to one brand or one model
-python src/run_pipeline.py --scope Norvik
-python src/run_pipeline.py --scope Norvik/NVW4510SW0
-
-# Point at another diagram tree
-python src/run_pipeline.py --raw-root /path/to/diagrams
-
-# Retune filters against cached OCR (takes seconds)
-python src/run_pipeline.py --skip-ocr --size-band-hi 2.0
-
-# Rebuild ground truth from output + reviewer corrections
-python src/build_groundtruth.py
-
-# Score against ground truth
-python src/evaluate.py --gt-dir ../data/synthetic/groundtruth --verbose
-python src/evaluate.py --gt-dir ../data/synthetic/groundtruth --scope Calden
-```
+| To | Run |
+|---|---|
+| Run every stage: OCR, filters, overlays, HTML | `python src/run_pipeline.py` |
+| Run one brand | `python src/run_pipeline.py --scope Norvik` |
+| Run one model | `python src/run_pipeline.py --scope Norvik/NVW4510SW0` |
+| Use another diagram tree | `python src/run_pipeline.py --raw-root /path/to/diagrams` |
+| Retune the filters on cached OCR (takes seconds) | `python src/run_pipeline.py --skip-ocr --size-band-hi 2.0` |
+| Rebuild ground truth from the output and reviewer corrections | `python src/build_groundtruth.py` |
+| Score against ground truth | `python src/evaluate.py --gt-dir ../data/synthetic/groundtruth --verbose` |
+| Score one brand | `python src/evaluate.py --gt-dir ../data/synthetic/groundtruth --scope Calden` |
 
 Then open `outputs/**/*.overlay.png` to check the filter verdicts and
 `outputs/**/*.html` for the finished diagram.

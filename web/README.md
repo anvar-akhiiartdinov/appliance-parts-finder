@@ -21,9 +21,12 @@ bundle).
 
 ```sh
 npm install
-npm run dev     # :5173, proxies /api to `wrangler dev` on :8787 (see ../README.md)
-npm run build   # type-check + production build to dist/, which the Worker serves
+npm run dev
 ```
+
+`npm run dev` serves the app on :5173 and proxies `/api` to `wrangler dev` on :8787 (see
+`../README.md`). `npm run build` type-checks and writes the production build to `dist/`,
+which the Worker serves.
 
 The scanner's file input opens the rear camera only in a secure context, so to try
 it on a phone, tunnel the dev server (`cloudflared tunnel --url http://localhost:5173`;

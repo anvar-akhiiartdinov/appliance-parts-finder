@@ -105,20 +105,47 @@ leave them.
 
 ## Run it locally
 
-Needs Node 24, Python 3.12 with Poetry, and Docker.
+You need Docker, Node 24, and Python 3.12 with Poetry. The commands are tested on macOS;
+on Windows, run them in WSL, because they need a Unix shell.
+
+With Docker running, set everything up once:
 
 ```sh
-docker compose up -d                                   # Postgres + a Neon HTTP proxy
+git clone https://github.com/anvar-akhiiartdinov/appliance-parts-finder.git
+cd appliance-parts-finder
+docker compose up -d
 
-cd data && poetry install --with dev
+cd data
+poetry install --with dev
 DATABASE_URL=postgres://postgres:postgres@localhost:5432/main \
-  poetry run python seed/load_db.py --schema           # tables + synthetic catalog
-./seed/load_r2.sh --local                              # diagrams into the local bucket
+  poetry run python seed/load_db.py --schema
 
-cd ../web && npm install && npm run build
-cd ../worker && npm install && cp .dev.vars.example .dev.vars
-npx wrangler dev                                       # http://localhost:8787, code LOCAL-DEV01
+cd ../web
+npm install
+npm run build
+
+cd ../worker
+npm install
+cp .dev.vars.example .dev.vars
+../data/seed/load_r2.sh --local
+npx wrangler dev
 ```
+
+Then open http://localhost:8787 and enter the code `LOCAL-DEV01`.
+
+Docker runs Postgres and a proxy that lets the Worker's Neon driver talk to it.
+`load_db.py` loads the synthetic catalog into Postgres. `load_r2.sh` puts the diagrams in
+a local bucket; it takes about a minute and prints nothing until it finishes.
+
+To start the app again later, from the repo folder:
+
+```sh
+docker compose up -d
+cd worker
+npx wrangler dev
+```
+
+`docker compose down` stops the database and keeps its data.
 
 For live reload on the frontend, also run `npm run dev` in `web/` and open
 http://localhost:5173. Chat and plate scanning need a `GROQ_API_KEY` in
