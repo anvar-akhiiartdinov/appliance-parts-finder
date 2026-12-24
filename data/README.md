@@ -5,6 +5,7 @@ Everything the demo runs on, and how to rebuild it.
 | Path | |
 |---|---|
 | `schema.sql` | the catalog: brands → models → diagram sets → diagrams → callouts → parts, plus listings |
+| `rag_schema.sql` | optional tables for manuals, error codes and repair guides; needs pgvector, so apply it separately, after `schema.sql` |
 | `ingest.sql` | staging rows → schema; upserts only, so re-running is safe |
 | `generator/` | draws the synthetic catalog (Pillow), with exact ground truth |
 | `seed/load_db.py` | loads `catalog.csv` + `listings.csv` into Postgres (no `psql` needed) |
@@ -41,12 +42,20 @@ misread were added from the ground truth (marked `"source": "ground_truth"`).
 
 ## Rebuild
 
-```sh
-poetry install --with dev        # Python 3.12+; creates .venv here
-poetry run python -m generator   # writes synthetic/ (deterministic for a given Pillow)
-poetry run pytest
+This needs Python 3.12 or newer. Poetry creates the virtualenv in `.venv/`.
 
-# re-detect the callouts and rebuild the bucket objects (needs ../cv set up)
+```sh
+poetry install --with dev
+poetry run python -m generator
+poetry run pytest
+```
+
+The generator writes `synthetic/`, and its output is always the same for a given Pillow
+version.
+
+To detect the callouts again and rebuild the bucket objects, set up `../cv` first, then:
+
+```sh
 cd ../cv && poetry run python src/run_pipeline.py && cd ../data
 poetry run python seed/build_r2.py
 ```
@@ -55,9 +64,12 @@ poetry run python seed/build_r2.py
 
 ```sh
 DATABASE_URL=postgres://postgres:postgres@localhost:5432/main \
-  poetry run python seed/load_db.py --schema      # tables + data; re-run any time
-./seed/load_r2.sh --local                          # or --remote for the deployed bucket
+  poetry run python seed/load_db.py --schema
+./seed/load_r2.sh --local
 ```
+
+`load_db.py --schema` creates the tables and loads the data; it is safe to run again. For
+the deployed bucket, use `--remote` instead of `--local`.
 
 `load_db.py --retailer` names the retailer the listings are stored under
 (default `partshub`); the Worker shows the retailer named by its `RETAILER` setting.
