@@ -135,7 +135,7 @@ Then open http://localhost:8787 and enter the code `LOCAL-DEV01`.
 
 Docker runs Postgres and a proxy that lets the Worker's Neon driver talk to it.
 `load_db.py` loads the synthetic catalog into Postgres. `load_r2.sh` puts the diagrams in
-a local bucket; it takes about a minute and prints nothing until it finishes.
+a local bucket, which takes about a minute.
 
 To start the app again later, from the repo folder:
 

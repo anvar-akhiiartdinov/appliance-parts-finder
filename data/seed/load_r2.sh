@@ -15,6 +15,13 @@ BUCKET=appliance-parts-demo
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 cd "$ROOT/../worker"   # local mode persists under worker/.wrangler, where `wrangler dev` reads
 
+objects() {
+  find "$ROOT/synthetic/r2" -type f \( -name '*.html' -o -name '*.hotspots.json' \) -print0 | sort -z
+}
+total=$(objects | tr -cd '\0' | wc -c | tr -d ' ')
+
+export WRANGLER_HIDE_BANNER=true   # it prints a notice per upload, which buries the counter
+echo "uploading $total objects to $BUCKET ($MODE)"
 count=0
 while IFS= read -r -d '' f; do
   key=${f#"$ROOT/synthetic/r2/"}
@@ -24,6 +31,7 @@ while IFS= read -r -d '' f; do
   esac
   npx wrangler r2 object put "$BUCKET/$key" --file "$f" --content-type "$type" "$MODE" >/dev/null
   count=$((count + 1))
-done < <(find "$ROOT/synthetic/r2" -type f \( -name '*.html' -o -name '*.hotspots.json' \) -print0 | sort -z)
+  if [[ -t 1 ]]; then printf '%s of %s\r' "$count" "$total"; fi   # a live counter, but not in logs
+done < <(objects)
 
 echo "uploaded $count objects to $BUCKET ($MODE)"
