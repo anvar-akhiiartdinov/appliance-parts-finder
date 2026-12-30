@@ -52,9 +52,11 @@ CREATE TABLE IF NOT EXISTS retailer_listings (
     price               NUMERIC(10,2),
     availability_status TEXT,                         -- kept in the retailer's own vocabulary
     listing_url         TEXT,
-    scraped_at          TIMESTAMPTZ NOT NULL DEFAULT now(),
+    loaded_at           TIMESTAMPTZ NOT NULL DEFAULT now(),
     UNIQUE (part_id, retailer)
 );
+-- For databases created before this column existed.
+ALTER TABLE retailer_listings ADD COLUMN IF NOT EXISTS loaded_at TIMESTAMPTZ NOT NULL DEFAULT now();
 
 CREATE INDEX IF NOT EXISTS idx_diagram_sets_model    ON diagram_sets(model_id);
 CREATE INDEX IF NOT EXISTS idx_hotspots_diagram      ON hotspots(diagram_id);

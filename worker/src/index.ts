@@ -136,9 +136,9 @@ app.post('/api/auth/logout', (c) => {
  * search box. Deliberately carries no callouts — those are fetched per diagram
  * so this response stays small.
  *
- * Brands are folded by brandKey(), which collapses the 'Whirlpool compact' and
- * 'Whirlpool electric' rows (appliance type that leaked into the scraped CSV's
- * brand column) into a single Whirlpool entry.
+ * Brands are folded by brandKey(), which collapses rows that carry an appliance
+ * type after the name ('<brand> compact', '<brand> electric') into a single
+ * entry per brand.
  */
 app.get('/api/index', async (c) => {
   const sql = db(c.env);

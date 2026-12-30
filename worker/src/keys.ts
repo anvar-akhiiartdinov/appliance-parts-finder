@@ -15,9 +15,9 @@
 //   2. Samsung model dirs use a colon ('RB12J8896S4:AA-00') where the database
 //      stores a slash ('RB12J8896S4/AA-00').
 //
-// Additionally the brands table carries appliance type that leaked in from the
-// scraped CSV's brand column ('Whirlpool compact', 'Whirlpool electric'), so
-// only the first word is significant.
+// Additionally some brands rows carry an appliance type after the brand name
+// ('<brand> compact', '<brand> electric'), so only the first word is
+// significant.
 //
 // Verified against the live bucket: this resolves 392 of 409 diagrams. The
 // remainder are diagrams whose model dir exists but which the OCR pipeline

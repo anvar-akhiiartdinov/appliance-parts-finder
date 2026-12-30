@@ -90,7 +90,7 @@ export interface PartRow {
   callout_number: string;
   part_number: string;
   /**
-   * The superseded number this callout was scraped as, present only when
+   * The superseded number the catalog lists for this callout, present only when
    * part_number is a replacement. Null for a part that is still current.
    */
   replaced_part_number: string | null;
@@ -114,8 +114,8 @@ export interface PartRow {
  * walk so a supersession cycle (none today, but the column has no constraint
  * preventing one) cannot hang the query.
  *
- * Which row's *listing* is reported depends on whether the replacement was
- * scraped in its own right. Only 692 of the 4,859 replacements were — the rest
+ * Which row's *listing* is reported depends on whether the replacement has a
+ * catalog row of its own. Only 692 of the 4,859 replacements do — the rest
  * are placeholder rows ingest.sql created from `replaced_by` alone, with no
  * description and no retailer_listing. So:
  *

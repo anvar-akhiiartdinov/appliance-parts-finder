@@ -1,4 +1,4 @@
-// Merges scraped parts (Postgres) with OCR'd hotspot positions (R2) by callout
+// Merges catalog parts (Postgres) with OCR'd hotspot positions (R2) by callout
 // number.
 //
 // Ported unchanged in behaviour from the buildCallouts() of the retired
@@ -10,7 +10,7 @@
 //   - a part with no matching hotspot -> kept with null coordinates, so it
 //     still appears in the parts table below the diagram
 //   - a hotspot with no matching part -> kept with null part fields, so an
-//     OCR'd number the scraper never listed still shows as an (unmatched) dot
+//     OCR'd number the catalog never listed still shows as an (unmatched) dot
 //
 // PartList.tsx re-collapses the duplicate-position rows for its table.
 
@@ -23,7 +23,7 @@ export interface Callout {
   y_pct: number | null;
   part_number: string | null;
   /**
-   * The superseded number the scraper listed for this callout, when
+   * The superseded number the catalog lists for this callout, when
    * part_number is the replacement it resolves to (see fetchParts). Null for a
    * current part, and for a hotspot with no part at all.
    */
