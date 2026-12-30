@@ -129,4 +129,4 @@ ON CONFLICT (part_id, retailer) DO UPDATE SET
     price               = COALESCE(EXCLUDED.price,               retailer_listings.price),
     availability_status = COALESCE(EXCLUDED.availability_status, retailer_listings.availability_status),
     listing_url         = COALESCE(EXCLUDED.listing_url,         retailer_listings.listing_url),
-    scraped_at          = now();
+    loaded_at           = now();

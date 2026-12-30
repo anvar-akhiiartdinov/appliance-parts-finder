@@ -60,7 +60,7 @@ export function PartPanel({ callout, onClose, onAsk }: Props) {
         <span className="panel-label">Part #</span>
         <span>{callout.part_number}</span>
       </div>
-      {/* The scraper listed a different number for this callout and marked it
+      {/* The catalog lists a different number for this callout and marks it
           replaced; the panel shows the replacement above, and the original here
           so a manual or an old parts list still matches up. */}
       {callout.replaced_part_number && (

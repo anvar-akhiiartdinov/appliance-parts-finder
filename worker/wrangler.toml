@@ -4,7 +4,7 @@
 # Three configurations:
 #   (top level)    `npx wrangler dev`, against docker compose (see ../README.md)
 #   [env.demo]     synthetic catalog, capped chat/scan, no web search
-#   [env.private]  the real catalog; its retailer is a secret
+#   [env.private]  its own catalog, no caps, web search on; its retailer is a secret
 #
 # Always deploy with --env: `npx wrangler deploy --env demo`.
 #
@@ -78,7 +78,7 @@ name = "AUTH_LIMITER"
 namespace_id = "1001"
 simple = { limit = 10, period = 60 }
 
-# --- private: the real catalog, for the two of us -----------------------------------------
+# --- private: its own catalog, no caps, web search on -------------------------------------
 
 [env.private]
 name = "appliance-parts"

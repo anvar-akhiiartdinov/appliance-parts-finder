@@ -96,7 +96,7 @@ leave them.
   and plate scans per session per day in KV and turns the chat's web search off. Data
   responses are `Cache-Control: private`.
 - **Deployments.** `worker/wrangler.toml` defines the demo (synthetic catalog, caps on)
-  and a private deployment on real data. Both run the same code with different bindings
+  and a private deployment with its own catalog. Both run the same code with different bindings
   and secrets. The deploy steps are in [`worker/README.md`](worker/README.md).
 - **Plate scans.** `/api/scan` accepts only base64 image data URLs. It doesn't take
   links, because the model provider would fetch them (an SSRF risk). It checks the file

@@ -59,7 +59,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
                    help="Where per-diagram part tables sliced out of the "
                         "model's results.json are cached.")
     p.add_argument("--parts", default="data/parts.json",
-                   help="Fallback part table when a model has no scraped parts.")
+                   help="Fallback part table when a model has no parts of its own.")
     p.add_argument("--scope", default=None, metavar="PREFIX",
                    help="Limit to a key prefix: 'Norvik' or 'Norvik/NVW4510SW0'.")
     p.add_argument("--skip-ocr", action="store_true",
